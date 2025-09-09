@@ -1,0 +1,3393 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Real Stat</title>
+    <!-- ----[  main Icon ] ---- -->
+    <link rel="icon" href="img/icon.webp" type="image/webp" />
+    <!-- ----[  main Css  file] ---- -->
+    <link rel="stylesheet" href="css/main.css" />
+    <!-- ----[  Tailwind link] ---- -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Swiper CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+<!-- for font awsome  -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+  </head>
+  <body>
+    <!----------[ Start Main Page ]------------>
+    <div
+      class="main_page w-full max-w-[1400px] mx-auto pt-[0px] relative flex flex-col items-center gap-[20px] bg-white mx-auto  "
+    >
+      <!----------[ Start Nav ]------------>
+      <div
+        class="nav z-[2] fixed w-[100%] mx-auto flex h-[55px] max-w-[1400px] justify-evenly align-center backdrop-blur-md bg-gray-500/50 text-[14px] max-[375px]:text-[5px] max-[375px]:pr-[2px] max-[375px]:h-[25px] max-[375px]:w-[100%]   max-[675px]:text-[8px] max-[675px]:pr-[4px] max-[975px]:text-[12px]"
+        style="box-shadow: 0 4px 6px rgba(42, 41, 41, 0.573)"
+      >
+  
+        <div class="z-[2] links my_center">
+          <ul class="flex gap-[20px] p-[5px] text-white max-[375px]:gap-[3px]  max-[675px]:gap-[4px]  max-[975px]:gap-[10px] ">
+            <li class="duration-200 hover:hover:scale-110">
+              <a
+                class="buy_nav hover:bg-black rounded-lg p-[5px] hover:text-emerald-300 hover:scale-110 z-[999] duration-200 cursor-pointer"
+                >Buy</a
+              >
+            </li>
+            <li class="duration-200 hover:hover:scale-110">
+              <a
+                class="Rent_nav hover:text-emerald-300 hover:scale-110 z-[999] duration-200 cursor-pointer hover:bg-black rounded-lg p-[5px]"
+                >Rent</a
+              >
+            </li>
+            <li class="duration-200 hover:scale-110 max-[375px]:pr-[2px] ">
+              <a
+                class="sale_nav hover:bg-black rounded-lg p-[5px] hover:text-emerald-300 hover:scale-110 z-[999] duration-200 cursor-pointer"
+                >Sela</a
+              >
+            </li>
+            <li class="duration-200 hover:hover:scale-110 max-[375px]:pr-[2px] ">
+              <a
+                class="Mortgage_nav hover:text-emerald-300 hover:scale-110 z-[999] duration-200 cursor-pointer"
+                >Mortgage</a
+              >
+            </li>
+            <li class="duration-200 hover:hover:scale-110 max-[375px]:pr-[2px] ">
+              <a
+                class="New_e_Insights_nav hover:bg-black rounded-lg p-[5px] hover:text-emerald-300 hover:scale-110 z-[999] duration-200 cursor-pointer"
+                >New & Insights</a
+              >
+            </li>
+            <li class=" duration-200 hover:hover:scale-110 max-[375px]:pr-[2px] ">
+              <a
+                class="Manage_nav hover:bg-black rounded-lg p-[5px] hover:text-emerald-300 hover:scale-110 z-[999] duration-200 cursor-pointer"
+                >Manage</a
+              >
+            </li>
+            <li class=" duration-200 hover:hover:scale-110 max-[375px]:pr-[2px] ">
+              <a
+                class="Advertise_nav hover:bg-black rounded-lg p-[5px] hover:text-emerald-300 hover:scale-110 z-[999] duration-200 cursor-pointer"
+                >Advertise</a
+              >
+            </li>
+          </ul>
+        </div>
+        <div
+          class="search_part border-2 border-cyan-600 rounded-lg !text-white my-auto relative cursor-pointer duration-200 w-[18%] relative mb-[10px] h-[40px] my_center justify-start pl-[15px] hover:bg-gray-300 duration-200  max-[375px]:h-[15px] max-[375px]:my-auto max-[375px]:p-[2px] max-[675px]:p-[2px]  max-[675px]:h-[25px] max-[675px]:my-auto max-[975px]:pl-[0] max-[975px]:h-[30px] max-[975px]:my-auto"
+        >
+          <div
+            class="title_city_groupe my_center text-[16px] gap-[5px] w-full select-none max-[375px]:text-[5px] max-[375px]:w-fit max-[375px]:h-[10px]  max-[675px]:text-[8px] max-[675px]:text-center max-[975px]:text-[12px] max-[975px]:h-[12px] "
+          >
+            Step Into Your City <i class="fa-solid fa-caret-down"></i>
+          </div>
+
+          <div
+            class="content_search z-[999] absolute pt-[5px] text-black p-[10px] w-full bg-gray-100 top-[100%] left-0 duration-200 border-t-black border-t-[2px]"
+          >
+            <input
+              type="search"
+              id="search"
+              placeholder="Find City"
+              class="search_input_nav rounded-[30px] w-full text-[10px] h-[25px] pl-[10px] mb-[10px] mt-[15px] border-black border-solid border-[1px]"
+            />
+            <ul class="overflow-y-scroll overflow-x-hidden h-[250px] ">
+              <li
+                class="name_li border-b-[1px] border-b-solid border-b-gray-500 w-full p-[4px] mb-[5px] duration-200 hover:translate-x-2"
+              >
+                <a>Alabama</a>
+              </li>
+              <li
+                class="name_li border-b-[1px] border-b-solid border-b-gray-500 w-full p-[4px] mb-[5px] duration-200 hover:translate-x-2"
+              >
+                <a>Alaska</a>
+              </li>
+              <li
+                class="name_li border-b-[1px] border-b-solid border-b-gray-500 w-full p-[4px] mb-[5px] duration-200 hover:translate-x-2"
+              >
+                <a>Arizona</a>
+              </li>
+              <li
+                class="name_li border-b-[1px] border-b-solid border-b-gray-500 w-full p-[4px] mb-[5px] duration-200 hover:translate-x-2"
+              >
+                <a>Arkansas</a>
+              </li>
+              <li
+                class="name_li border-b-[1px] border-b-solid border-b-gray-500 w-full p-[4px] mb-[5px] duration-200 hover:translate-x-2"
+              >
+                <a>California</a>
+              </li>
+              <li
+                class="name_li border-b-[1px] border-b-solid border-b-gray-500 w-full p-[4px] mb-[5px] duration-200 hover:translate-x-2"
+              >
+                <a>Colorado</a>
+              </li>
+              <li
+                class="name_li border-b-[1px] border-b-solid border-b-gray-500 w-full p-[4px] mb-[5px] duration-200 hover:translate-x-2"
+              >
+                <a>Connecticut</a>
+              </li>
+              <li
+                class="name_li border-b-[1px] border-b-solid border-b-gray-500 w-full p-[4px] mb-[5px] duration-200 hover:translate-x-2"
+              >
+                <a>Delaware</a>
+              </li>
+              <li
+                class="name_li border-b-[1px] border-b-solid border-b-gray-500 w-full p-[4px] mb-[5px] duration-200 hover:translate-x-2"
+              >
+                <a>Florida</a>
+              </li>
+              <li
+                class="name_li border-b-[1px] border-b-solid border-b-gray-500 w-full p-[4px] mb-[5px] duration-200 hover:translate-x-2"
+              >
+                <a>Georgia</a>
+              </li>
+              <li
+                class="name_li border-b-[1px] border-b-solid border-b-gray-500 w-full p-[4px] mb-[5px] duration-200 hover:translate-x-2"
+              >
+                <a>Hawaii</a>
+              </li>
+              <li
+                class="name_li border-b-[1px] border-b-solid border-b-gray-500 w-full p-[4px] mb-[5px] duration-200 hover:translate-x-2"
+              >
+                <a>Idaho</a>
+              </li>
+              <li
+                class="name_li border-b-[1px] border-b-solid border-b-gray-500 w-full p-[4px] mb-[5px] duration-200 hover:translate-x-2"
+              >
+                <a>Illinois</a>
+              </li>
+              <li
+                class="name_li border-b-[1px] border-b-solid border-b-gray-500 w-full p-[4px] mb-[5px] duration-200 hover:translate-x-2"
+              >
+                <a>Indiana</a>
+              </li>
+              <li
+                class="name_li border-b-[1px] border-b-solid border-b-gray-500 w-full p-[4px] mb-[5px] duration-200 hover:translate-x-2"
+              >
+                <a>Iowa</a>
+              </li>
+              <li
+                class="name_li border-b-[1px] border-b-solid border-b-gray-500 w-full p-[4px] mb-[5px] duration-200 hover:translate-x-2"
+              >
+                <a>Kansas</a>
+              </li>
+              <li
+                class="name_li border-b-[1px] border-b-solid border-b-gray-500 w-full p-[4px] mb-[5px] duration-200 hover:translate-x-2"
+              >
+                <a>Kentucky</a>
+              </li>
+              <li
+                class="name_li border-b-[1px] border-b-solid border-b-gray-500 w-full p-[4px] mb-[5px] duration-200 hover:translate-x-2"
+              >
+                <a>Louisiana</a>
+              </li>
+              <li
+                class="name_li border-b-[1px] border-b-solid border-b-gray-500 w-full p-[4px] mb-[5px] duration-200 hover:translate-x-2"
+              >
+                <a>Maine</a>
+              </li>
+              <li
+                class="name_li border-b-[1px] border-b-solid border-b-gray-500 w-full p-[4px] mb-[5px] duration-200 hover:translate-x-2"
+              >
+                <a>Maryland</a>
+              </li>
+              <li
+                class="name_li border-b-[1px] border-b-solid border-b-gray-500 w-full p-[4px] mb-[5px] duration-200 hover:translate-x-2"
+              >
+                <a>Massachusetts</a>
+              </li>
+              <li
+                class="name_li border-b-[1px] border-b-solid border-b-gray-500 w-full p-[4px] mb-[5px] duration-200 hover:translate-x-2"
+              >
+                <a>Michigan</a>
+              </li>
+              <li
+                class="name_li border-b-[1px] border-b-solid border-b-gray-500 w-full p-[4px] mb-[5px] duration-200 hover:translate-x-2"
+              >
+                <a>Minnesota</a>
+              </li>
+              <li
+                class="name_li border-b-[1px] border-b-solid border-b-gray-500 w-full p-[4px] mb-[5px] duration-200 hover:translate-x-2"
+              >
+                <a>Mississippi</a>
+              </li>
+              <li
+                class="name_li border-b-[1px] border-b-solid border-b-gray-500 w-full p-[4px] mb-[5px] duration-200 hover:translate-x-2"
+              >
+                <a>Missouri</a>
+              </li>
+              <li
+                class="name_li border-b-[1px] border-b-solid border-b-gray-500 w-full p-[4px] mb-[5px] duration-200 hover:translate-x-2"
+              >
+                <a>Montana</a>
+              </li>
+              <li
+                class="name_li border-b-[1px] border-b-solid border-b-gray-500 w-full p-[4px] mb-[5px] duration-200 hover:translate-x-2"
+              >
+                <a>Nebraska</a>
+              </li>
+              <li
+                class="name_li border-b-[1px] border-b-solid border-b-gray-500 w-full p-[4px] mb-[5px] duration-200 hover:translate-x-2"
+              >
+                <a>Nevada</a>
+              </li>
+              <li
+                class="name_li border-b-[1px] border-b-solid border-b-gray-500 w-full p-[4px] mb-[5px] duration-200 hover:translate-x-2"
+              >
+                <a>New Hampshire</a>
+              </li>
+              <li
+                class="name_li border-b-[1px] border-b-solid border-b-gray-500 w-full p-[4px] mb-[5px] duration-200 hover:translate-x-2"
+              >
+                <a>New Jersey</a>
+              </li>
+              <li
+                class="name_li border-b-[1px] border-b-solid border-b-gray-500 w-full p-[4px] mb-[5px] duration-200 hover:translate-x-2"
+              >
+                <a>New Mexico</a>
+              </li>
+              <li
+                class="name_li border-b-[1px] border-b-solid border-b-gray-500 w-full p-[4px] mb-[5px] duration-200 hover:translate-x-2"
+              >
+                <a>New York</a>
+              </li>
+              <li
+                class="name_li border-b-[1px] border-b-solid border-b-gray-500 w-full p-[4px] mb-[5px] duration-200 hover:translate-x-2"
+              >
+                <a>North Carolina</a>
+              </li>
+              <li
+                class="name_li border-b-[1px] border-b-solid border-b-gray-500 w-full p-[4px] mb-[5px] duration-200 hover:translate-x-2"
+              >
+                <a>North Dakota</a>
+              </li>
+              <li
+                class="name_li border-b-[1px] border-b-solid border-b-gray-500 w-full p-[4px] mb-[5px] duration-200 hover:translate-x-2"
+              >
+                <a>Ohio</a>
+              </li>
+              <li
+                class="name_li border-b-[1px] border-b-solid border-b-gray-500 w-full p-[4px] mb-[5px] duration-200 hover:translate-x-2"
+              >
+                <a>Oklahoma</a>
+              </li>
+              <li
+                class="name_li border-b-[1px] border-b-solid border-b-gray-500 w-full p-[4px] mb-[5px] duration-200 hover:translate-x-2"
+              >
+                <a>Oregon</a>
+              </li>
+              <li
+                class="name_li border-b-[1px] border-b-solid border-b-gray-500 w-full p-[4px] mb-[5px] duration-200 hover:translate-x-2"
+              >
+                <a>Pennsylvania</a>
+              </li>
+              <li
+                class="name_li border-b-[1px] border-b-solid border-b-gray-500 w-full p-[4px] mb-[5px] duration-200 hover:translate-x-2"
+              >
+                <a>Rhode Island</a>
+              </li>
+              <li
+                class="name_li border-b-[1px] border-b-solid border-b-gray-500 w-full p-[4px] mb-[5px] duration-200 hover:translate-x-2"
+              >
+                <a>South Carolina</a>
+              </li>
+              <li
+                class="name_li border-b-[1px] border-b-solid border-b-gray-500 w-full p-[4px] mb-[5px] duration-200 hover:translate-x-2"
+              >
+                <a>South Dakota</a>
+              </li>
+              <li
+                class="name_li border-b-[1px] border-b-solid border-b-gray-500 w-full p-[4px] mb-[5px] duration-200 hover:translate-x-2"
+              >
+                <a>Tennessee</a>
+              </li>
+              <li
+                class="name_li border-b-[1px] border-b-solid border-b-gray-500 w-full p-[4px] mb-[5px] duration-200 hover:translate-x-2"
+              >
+                <a>Texas</a>
+              </li>
+              <li
+                class="name_li border-b-[1px] border-b-solid border-b-gray-500 w-full p-[4px] mb-[5px] duration-200 hover:translate-x-2"
+              >
+                <a>Utah</a>
+              </li>
+              <li
+                class="name_li border-b-[1px] border-b-solid border-b-gray-500 w-full p-[4px] mb-[5px] duration-200 hover:translate-x-2"
+              >
+                <a>Vermont</a>
+              </li>
+              <li
+                class="name_li border-b-[1px] border-b-solid border-b-gray-500 w-full p-[4px] mb-[5px] duration-200 hover:translate-x-2"
+              >
+                <a>Virginia</a>
+              </li>
+              <li
+                class="name_li border-b-[1px] border-b-solid border-b-gray-500 w-full p-[4px] mb-[5px] duration-200 hover:translate-x-2"
+              >
+                <a>Washington</a>
+              </li>
+              <li
+                class="name_li border-b-[1px] border-b-solid border-b-gray-500 w-full p-[4px] mb-[5px] duration-200 hover:translate-x-2"
+              >
+                <a>West Virginia</a>
+              </li>
+              <li
+                class="name_li border-b-[1px] border-b-solid border-b-gray-500 w-full p-[4px] mb-[5px] duration-200 hover:translate-x-2"
+              >
+                <a>Wisconsin</a>
+              </li>
+              <li
+                class="name_li border-b-[1px] border-b-solid border-b-gray-500 w-full p-[4px] mb-[5px] duration-200 hover:translate-x-2"
+              >
+                <a>Wyoming</a>
+              </li>
+            </ul>
+          </div>
+          <!-- <input
+            class="peer bg-transparent w-[150%] h-[30px] p-[5px] pl-[30px] border-[2px] border-gray-300 border-solid text-white placeholder-white focus:placeholder-emerald-100 focus:border-emerald-100 duration-200 text-red-800 rounded-[20px]"
+            type="text"
+            id="search"
+            placeholder="Keep Search"
+          />
+          <i
+            class="fas fa-search absolute left-2 top-1/2 -translate-y-1/2 text-gray-300 pr-[3px] peer-focus:text-emerald-100"
+          ></i> -->
+        </div>
+        <div
+          class="login my_center text-white text-[12px] gap-[12px] bg-cyan-800 w-[12%] h-[35px] my-auto rounded-lg max-[375px]:text-[5px] max-[375px]:h-[17px] max-[375px]:gap-[2px]  max-[675px]:gap-[2px] max-[675px]:text-[6px] max-[675px]:h-[20px] max-[975px]:text-[12px] max-[975px]:gap-[2px] max-[975px]:w-[15%]"
+        >
+          <div
+            class="logIn w-[50%] my_center hover:scale-110 duration-200 cursor-pointer hover:text-cyan-500"
+          >
+            <a>Loge In</a>
+          </div>
+          <div
+            class="signUp bg-gray-900 w-[50%] my_center h-full rounded-lg hover:scale-110 duration-200 hover:text-cyan-500 cursor-pointer"
+          >
+            Sign Up
+          </div>
+        </div>
+      </div>
+      <!-- ---[ Start Pop li nav]--- -->
+      <div
+        class="pop_container fixed bg-gray-100 p-[18px] z-[999] w-4/5 max-w-[1200px] top-[-450px] rounded-lg duration-200 no-select opacity-1"
+      >
+        <div class="buy_items all_items_nav w-full duration-200 no-select">
+          <div class="first_column border-r-black border-r-[2px]">
+            <h4
+              class="font-bold text-[18px] mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              buy item
+            </h4>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Home
+            </h6>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Forecloesure
+            </h6>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Open
+            </h6>
+          </div>
+          <div class="second_column border-r-black border-r-[2px]">
+            <h4
+              class="font-bold text-[18px] mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Home For Sale
+            </h4>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Home
+            </h6>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Forecloesure
+            </h6>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Open
+            </h6>
+          </div>
+          <div class="Third_column">
+            <h4
+              class="font-bold text-[18px] mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Home For Sale
+            </h4>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Home
+            </h6>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Forecloesure
+            </h6>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Open
+            </h6>
+          </div>
+          <div class="Four_column border-r-black border-r-[2px]">
+            <h4
+              class="font-bold text-[18px] mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Home For Sale
+            </h4>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Home
+            </h6>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Forecloesure
+            </h6>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Open
+            </h6>
+          </div>
+        </div>
+        <div class="Rent_items all_items_nav w-full duration-200 no-select">
+          <div class="first_column border-r-black border-r-[2px]">
+            <h4
+              class="font-bold text-[18px] mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Rent ITEM
+            </h4>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Home
+            </h6>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Forecloesure
+            </h6>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Open
+            </h6>
+          </div>
+          <div class="second_column border-r-black border-r-[2px]">
+            <h4
+              class="font-bold text-[18px] mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Home For Sale
+            </h4>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Home
+            </h6>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Forecloesure
+            </h6>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Open
+            </h6>
+          </div>
+          <div class="Third_column">
+            <h4
+              class="font-bold text-[18px] mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Home For Sale
+            </h4>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Home
+            </h6>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Forecloesure
+            </h6>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Open
+            </h6>
+          </div>
+          <div class="Four_column border-r-black border-r-[2px]">
+            <h4
+              class="font-bold text-[18px] mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Home For Sale
+            </h4>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Home
+            </h6>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Forecloesure
+            </h6>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Open
+            </h6>
+          </div>
+        </div>
+        <div class="sale_items all_items_nav w-full duration-200 no-select">
+          <div class="first_column border-r-black border-r-[2px]">
+            <h4
+              class="font-bold text-[18px] mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Sale Item
+            </h4>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Home
+            </h6>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Forecloesure
+            </h6>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Open
+            </h6>
+          </div>
+          <div class="second_column border-r-black border-r-[2px]">
+            <h4
+              class="font-bold text-[18px] mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Home For Sale
+            </h4>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Home
+            </h6>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Forecloesure
+            </h6>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Open
+            </h6>
+          </div>
+          <div class="Third_column">
+            <h4
+              class="font-bold text-[18px] mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Home For Sale
+            </h4>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Home
+            </h6>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Forecloesure
+            </h6>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Open
+            </h6>
+          </div>
+          <div class="Four_column border-r-black border-r-[2px]">
+            <h4
+              class="font-bold text-[18px] mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Home For Sale
+            </h4>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Home
+            </h6>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Forecloesure
+            </h6>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Open
+            </h6>
+          </div>
+        </div>
+        <div class="Mortgage_items all_items_nav w-full duration-200 no-select">
+          <div class="first_column border-r-black border-r-[2px]">
+            <h4
+              class="font-bold text-[18px] mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Mortgage_items
+            </h4>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Home
+            </h6>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Forecloesure
+            </h6>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Open
+            </h6>
+          </div>
+          <div class="second_column border-r-black border-r-[2px]">
+            <h4
+              class="font-bold text-[18px] mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Home For Sale
+            </h4>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Home
+            </h6>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Forecloesure
+            </h6>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Open
+            </h6>
+          </div>
+          <div class="Third_column">
+            <h4
+              class="font-bold text-[18px] mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Home For Sale
+            </h4>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Home
+            </h6>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Forecloesure
+            </h6>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Open
+            </h6>
+          </div>
+          <div class="Four_column border-r-black border-r-[2px]">
+            <h4
+              class="font-bold text-[18px] mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Home For Sale
+            </h4>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Home
+            </h6>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Forecloesure
+            </h6>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Open
+            </h6>
+          </div>
+        </div>
+        <div
+          class="New_e_Insights_items all_items_nav w-full duration-200 no-select"
+        >
+          <div class="first_column border-r-black border-r-[2px]">
+            <h4
+              class="font-bold text-[18px] mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              New_e_Insights_items
+            </h4>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Home
+            </h6>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Forecloesure
+            </h6>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Open
+            </h6>
+          </div>
+          <div class="second_column border-r-black border-r-[2px]">
+            <h4
+              class="font-bold text-[18px] mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Home For Sale
+            </h4>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Home
+            </h6>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Forecloesure
+            </h6>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Open
+            </h6>
+          </div>
+          <div class="Third_column">
+            <h4
+              class="font-bold text-[18px] mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Home For Sale
+            </h4>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Home
+            </h6>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Forecloesure
+            </h6>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Open
+            </h6>
+          </div>
+          <div class="Four_column border-r-black border-r-[2px]">
+            <h4
+              class="font-bold text-[18px] mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Home For Sale
+            </h4>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Home
+            </h6>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Forecloesure
+            </h6>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Open
+            </h6>
+          </div>
+        </div>
+        <div class="Manage_items all_items_nav w-full duration-200 no-select">
+          <div class="first_column border-r-black border-r-[2px]">
+            <h4
+              class="font-bold text-[18px] mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Manage_items
+            </h4>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Home
+            </h6>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Forecloesure
+            </h6>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Open
+            </h6>
+          </div>
+          <div class="second_column border-r-black border-r-[2px]">
+            <h4
+              class="font-bold text-[18px] mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Home For Sale
+            </h4>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Home
+            </h6>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Forecloesure
+            </h6>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Open
+            </h6>
+          </div>
+          <div class="Third_column">
+            <h4
+              class="font-bold text-[18px] mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Home For Sale
+            </h4>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Home
+            </h6>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Forecloesure
+            </h6>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Open
+            </h6>
+          </div>
+          <div class="Four_column border-r-black border-r-[2px]">
+            <h4
+              class="font-bold text-[18px] mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Home For Sale
+            </h4>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Home
+            </h6>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Forecloesure
+            </h6>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Open
+            </h6>
+          </div>
+        </div>
+        <div
+          class="Advertise_items all_items_nav w-full duration-200 no-select"
+        >
+          <div class="first_column border-r-black border-r-[2px]">
+            <h4
+              class="font-bold text-[18px] mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Advertise_items
+            </h4>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Home
+            </h6>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Forecloesure
+            </h6>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Open
+            </h6>
+          </div>
+          <div class="second_column border-r-black border-r-[2px]">
+            <h4
+              class="font-bold text-[18px] mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Home For Sale
+            </h4>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Home
+            </h6>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Forecloesure
+            </h6>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Open
+            </h6>
+          </div>
+          <div class="Third_column">
+            <h4
+              class="font-bold text-[18px] mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Home For Sale
+            </h4>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Home
+            </h6>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Forecloesure
+            </h6>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Open
+            </h6>
+          </div>
+          <div class="Four_column border-r-black border-r-[2px]">
+            <h4
+              class="font-bold text-[18px] mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Home For Sale
+            </h4>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Home
+            </h6>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Forecloesure
+            </h6>
+            <h6
+              class="mb-[5px] cursor-pointer hover:translate-y-[-3px] duration-200"
+            >
+              Vero Beach Open
+            </h6>
+          </div>
+        </div>
+      </div>
+      <!-- ---[ end Pop li nav]--- -->
+      <!----------[ End Nav ]------------>
+      <!----------[ Start Favorit Cart ]------------>
+      <div
+        class="favorit_cart fixed text-gray-200 z-[999] left-[0px] w-[18%] bg-gray-500 h-[100%] p-[5px] border-2 border-cyan-800 border-[3px] flex flex-col justify-between text-center gap-[5px] duration-200 max-[375px]:w-[50%] max-[675px]:w-[48%]  max-[975px]:w-[30%] " 
+      >
+        <span
+          class="btn_show_cart absolute top-[42px] right-[-40px] w-[48px] h-[29px] bg-cyan-800 my_center text-[25px] duration-200 hover:bg-gray-800 cursor-pointer"
+        >
+        </span>
+        <div class="top_content w-full bg-cyan-800 border-2 border-[2px]">
+          <h4 class="w-full border-b-2 h-[35px] my_center">Favorit Cart</h4>
+          <h5 class="h-[30px] my_center gap-[10px]"></h5>
+        </div>
+        <div
+          class="middel_content bg-cyan-800 h-full border-2 p-[10px] flex flex-col gap-[10px] w-full overflow-y-scroll"
+        ></div>
+        <div
+          class="bottom w-full bg-cyan-800 border-2 cursor-pointer duration-200 hover:bg-gray-600"
+        >
+          <h4>More</h4>
+        </div>
+      </div>
+
+      <!----------[ Start main Screen ]------------>
+      <div
+        class="img_screen w-full h-[750px] relative bg-cyan-600 overflow-hidden max-[375px]:h-[400px] max-[675px]:h-[500px]  "
+      >
+        <a class="main_img_screen">
+          <img id="slider" src="img/house_3.jpg" alt="main_screen" />
+        </a>
+
+        <!----------[ Start Right Icon ]------------>
+        <div
+          class="box_icon fixed z-[999] right-[0] top-[40%] flex flex-col gap-[10px] text-cyan-600 pr-[20px] text-[30px] cursor-pointer  max-[375px]:text-[12px] max-[375px]:pr-[8px] "
+        >
+          <a
+            class="hover:scale-[1.3] hover:text-cyan-500 duration-200  "
+            ><i class="fa-brands fa-facebook"></i
+          ></a>
+          <a
+            class="hover:scale-[1.3] hover:text-cyan-500 duration-200  "
+            ><i class="fa-brands fa-whatsapp"></i
+          ></a>
+          <a
+            class="hover:scale-[1.3] hover:text-cyan-500 duration-200  "
+            ><i class="fa-solid fa-phone"></i
+          ></a>
+          <a
+            class="hover:scale-[1.3] hover:text-cyan-500 duration-200  "
+            ><i class="fa-solid fa-location-dot"></i
+          ></a>
+        </div>
+        <!----------[ End Right Icon ]------------>
+        <!----------[ Start text Screen ]------------>
+        <div
+          class="text_screen absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-cyan-600 text-[40px] text-center border-2 border-cyan-600 border-solid h-[30%] my_center flex-col font-bold w-full max-[375px]:text-[15px] max-[375px]:h-[30%]  max-[675px]:text-[20px] max-[675px]:h-[30%] max-[975px]:text-[25px] max-[975px]:h-[20%]"
+        >
+          <h2>Live Where You Love</h2>
+        <div class="search_main_screen flex w-full relative my_center mt-[40px] max-[375px]:mt-[10px] max-[675px]:mt-[12px] ">
+          <i class="fa-solid fa-magnifying-glass relative text-cyan-600 left-[7%] text-[24px] top-[0px]  bg-gray-600 p-[8px] rounded-full cursor-pointer duration-200 hover:scale-110 max-[375px]:text-[8px]  max-[675px]:text-[12px] max-[675px]:left-[10%]  max-[975px]:text-[16px]"></i>
+          <input type="text" placeholder="Place Neighborhood , school  or agint"  class=" border-cyan-600 text-[25px] w-[80%] h-[55px]  pl-[50px] rounded-[20px] text-black max-[375px]:h-[25px] max-[375px]:text-[10px] max-[375px]:pl-[15px] max-[675px]:text-[12px]  max-[675px]:pl-[18px] max-[675px]:h-[30px]  max-[975px]:pl-[22px] max-[975px]:h-[35px]">
+        </div>    
+    </div>
+        <!----------[ Start text Screen ]------------>
+      </div>
+      <!----------[ End main Screen ]------------>
+      <!----------[ Start The 3 new Units ]------------>
+
+<div class="the_3_units w-full  px-[50px] py-[20px] max-[375px]:py-[0px] max-[375px]:px-[2px] max-[675px]:p-[2px]   ">
+  <div class="title w-[60%] capitalize max-w-[550px] text-center text-cyan-800  font-bold  mx-auto my-[20px]  max-[375px]:text-[6px]  max-[675px]:text-[8px]  "><p>Our new residential units combine modern design, premium comfort, and unmatched luxury living</p></div>
+
+<div class="content_3 w-4/5 mx-auto flex gap-[10px]  justify-center h-[500px] max-[375px]:w-full max-[375px]:h-[300px] max-[675px]:h-[400px]  max-[675px]:w-full max-[975px]:h-[450px]">
+  <a class="unit_img_1 border-2 border-cyan-800 overflow-hidden cursor-pointer w-[30%]" data-value="1" ><img class="duration-200 hover:scale-[1.4]" src="img/house_1.jpg" alt=""></a>
+  <a class="unit_img_2 border-2 border-cyan-800 overflow-hidden cursor-pointer w-[30%]" data-value="2"><img class="duration-200 hover:scale-[1.4]" src="img/house_3.jpg" alt=""></a>
+  <a class="unit_img_3 border-2 border-cyan-800 overflow-hidden cursor-pointer w-[30%]" data-value="3"><img class="duration-200 hover:scale-[1.4]" src="img/house_4.jpg" alt=""></a>
+</div>
+
+<div class="btn_the_3_units w-full">
+  <h5 class="w-[20%] rounded-lg font-bold mx-auto mt-[20px] border-2 duration-200 hover:bg-cyan-600 cursor-pointer text-center text-[18px] hover:scale-[1.2] max-[375px]:text-[10px]  max-[675px]:text-[12px] ">Learn More</h5>
+</div>
+</div>
+      <!----------[ End The 3 new Units ]------------>
+      <!----------[ Start Listing ]------------>
+      
+      <div class="listing w-full p-[20px] bg-gray-100">
+        <div class="title_listing w-full mb-[20px]  ">
+          <h4 class="bg-gray-200 w-auto p-[10px] rounded-lg text-center text-[30px] max-w-[50%] mx-auto rounded-t-[100px] text-cyan-800 max-[375px]:text-[12px] max-[675px]:text-[14px]  max-[975px]:text-[20px] ">Prestigious Dream Homes
+</h4>
+        </div>
+
+        <div class="links_listing w-full my_center ">
+          <ul class="flex w-full my_center gap-[20px] py-[5px] text-[18px] max-[375px]:text-[7px] max-[375px]:gap-[5px]  max-[675px]:text-[10px]  max-[675px]:gap-[6px] max-[975px]:text-[15px] ">
+            <li
+              class="filter-btn px-[10px]  duration-200 hover:bg-cyan-700 cursor-pointer hover:scale-110 border-gray-300 border-2 active"
+              data-target="cata-1"
+            >
+              <a>Villas</a>
+            </li>
+            <li
+              class="filter-btn px-[10px]  duration-200 hover:bg-cyan-700 cursor-pointer hover:scale-110 border-gray-300 border-2"
+              data-target="cata-2"
+            >
+              <a>Duplex Homes</a>
+            </li>
+            <li
+              class="filter-btn px-[10px]  duration-200 hover:bg-cyan-700 cursor-pointer hover:scale-110 border-gray-300 border-2"
+              data-target="cata-3"
+            >
+              <a>Apartment</a>
+            </li>
+            <li
+              class="filter-btn px-[10px]  duration-200 hover:bg-cyan-700 cursor-pointer hover:scale-110 border-gray-300 border-2"
+              data-target="cata-4"
+            >
+              <a>Townhous</a>
+            </li>
+    
+          </ul>
+        </div>
+        
+        <div class="container_of_box_items">
+          <!-- <div class="box_items cata-1 w-full mt-[25px] font-bold mx-auto max-[375px]:text-[10px] "></div>
+            <div
+              class="item single_item my_center flex-col h-[300px] p-[5px] border-2 border-gray-300 box-shadow-md duration-[0.5s] hover:-translate-y-1 hover:bg-gray-100 w-[100%] hover:shadow-lg"
+              data-cart="1"
+            >
+              <a 
+              data-show="1"
+              class="to_item_page w-full h-[80%] overflow-hidden"
+                ><img
+                  class="rounded-lg duration-200 hover:scale-[1.2] cursor-pointer"
+                  src="img/house_1.jpg"
+                  alt=""
+              /></a>
+              <div
+                class="price_favorit h-[10%] mt-[5px] flex justify-between w-full mx-auto relative"
+              >
+                <h4>230.000.00</h4>
+                <i
+                  class="fa-solid fa-heart cursor-pointer duration-200 btn_add_cart heart_list relative right-[20px] bg-gray-100 p-[5px] rounded-[50%] top-[-50px] hover:scale-[1.3]"
+                ></i>
+              </div>
+              <div class="bottom h=[28%] w-full">
+                <h5 class="text-[15px] mt-[0]">Apartmet T1 na Ratina</h5>
+                <p class="text-[12px] text-gray-400">Choose as you like</p>
+                <div class="volum flex gap-[10px] justify-between">
+                  <a><i class="fa-solid fa-house"></i> 280 M² </a>
+                  <a> <i class="fa-solid fa-square-parking"></i> 2</a>
+                  <a> <i class="fa-solid fa-person-swimming"></i> 1</a>
+                </div>
+                <div class="location flex justify-between text-[18px]">
+                  <a>Califonia</a>
+                  <a>
+                    <span class="delete_from_cart hidden">Delet</span>
+                    <i
+                      class="fa-solid fa-location-dot duration-200 hover:text-cyan-700 cursor-pointer text-[20px]"
+                    ></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div
+              class="item single_item my_center flex-col h-[300px] p-[5px] border-2 border-gray-300 box-shadow-md duration-[0.5s] hover:-translate-y-1 hover:bg-gray-100 w-[100%]"
+              data-cart="2"
+
+            >
+              <a               data-show="2"
+ class="to_item_page w-full h-[80%] overflow-hidden"
+                ><img
+                  class="rounded-lg duration-200 hover:scale-[1.2] cursor-pointer"
+                  src="img/house_2.jpg"
+                  alt=""
+              /></a>
+              <div
+                class="price_favorit h-[10%] mt-[5px] flex justify-between w-full mx-auto"
+              >
+                <h4>230.000.00</h4>
+                <i
+                  class="fa-solid fa-heart cursor-pointer duration-200 btn_add_cart heart_list"
+                ></i>
+              </div>
+              <div class="bottom h=[28%] w-full">
+                <h5 class="text-[15px] mt-[0]">Apartmet T1 na Ratina</h5>
+                <p class="text-[12px] text-gray-400">Choose as you like</p>
+                <div class="volum flex gap-[10px] justify-between">
+                  <a><i class="fa-solid fa-house"></i> 280 M² </a>
+                  <a> <i class="fa-solid fa-square-parking"></i> 2</a>
+                  <a> <i class="fa-solid fa-person-swimming"></i> 1</a>
+                </div>
+                <div class="location flex justify-between text-[18px]">
+                  <a>Califonia</a>
+                  <a>
+                    <span class="delete_from_cart hidden">Delet</span>
+                    <i
+                      class="fa-solid fa-location-dot duration-200 hover:text-cyan-700 cursor-pointer text-[20px]"
+                    ></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div
+              class="item single_item my_center flex-col h-[300px] p-[5px] border-2 border-gray-300 box-shadow-md duration-[0.5s] hover:-translate-y-1 hover:bg-gray-100 w-[100%]"
+              data-cart="3"
+
+            >
+              <a 
+              data-show="3"
+               class="to_item_page w-full h-[80%] overflow-hidden"
+                ><img
+                  class="rounded-lg duration-200 hover:scale-[1.2] cursor-pointer"
+                  src="img/house_5.jpg"
+                  alt=""
+              /></a>
+              <div
+                class="price_favorit h-[10%] mt-[5px] flex justify-between w-full mx-auto"
+              >
+                <h4>230.000.00</h4>
+                <i
+                  class="fa-solid fa-heart cursor-pointer duration-200 btn_add_cart heart_list"
+                ></i>
+              </div>
+              <div class="bottom h=[28%] w-full">
+                <h5 class="text-[15px] mt-[0]">Apartmet T1 na Ratina</h5>
+                <p class="text-[12px] text-gray-400">Choose as you like</p>
+                <div class="volum flex gap-[10px] justify-between">
+                  <a><i class="fa-solid fa-house"></i> 280 M² </a>
+                  <a> <i class="fa-solid fa-square-parking"></i> 2</a>
+                  <a> <i class="fa-solid fa-person-swimming"></i> 1</a>
+                </div>
+                <div class="location flex justify-between text-[18px]">
+                  <a>Califonia</a>
+                  <a>
+                    <span class="delete_from_cart hidden">Delet</span>
+                    <i
+                      class="fa-solid fa-location-dot duration-200 hover:text-cyan-700 cursor-pointer text-[20px]"
+                    ></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div
+              class="item single_item my_center flex-col h-[300px] p-[5px] border-2 border-gray-300 box-shadow-md duration-[0.5s] hover:-translate-y-1 hover:bg-gray-100 w-[100%]"
+              data-cart="4"
+
+            >
+              <a
+                            data-show="4"
+ class="to_item_page w-full h-[80%] overflow-hidden"
+                ><img
+                  class="rounded-lg duration-200 hover:scale-[1.2] cursor-pointer"
+                  src="img/house_1.jpg"
+                  alt=""
+              /></a>
+              <div
+                class="price_favorit h-[10%] mt-[5px] flex justify-between w-full mx-auto"
+              >
+                <h4>230.000.00</h4>
+                <i
+                  class="fa-solid fa-heart cursor-pointer duration-200 btn_add_cart heart_list"
+                ></i>
+              </div>
+              <div class="bottom h=[28%] w-full">
+                <h5 class="text-[15px] mt-[0]">Apartmet T1 na Ratina</h5>
+                <p class="text-[12px] text-gray-400">Choose as you like</p>
+                <div class="volum flex gap-[10px] justify-between">
+                  <a><i class="fa-solid fa-house"></i> 280 M² </a>
+                  <a> <i class="fa-solid fa-square-parking"></i> 2</a>
+                  <a> <i class="fa-solid fa-person-swimming"></i> 1</a>
+                </div>
+                <div class="location flex justify-between text-[18px]">
+                  <a>Califonia</a>
+                  <a>
+                    <span class="delete_from_cart hidden">Delet</span>
+                    <i
+                      class="fa-solid fa-location-dot duration-200 hover:text-cyan-700 cursor-pointer text-[20px]"
+                    ></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div
+              class="item single_item my_center flex-col h-[300px] p-[5px] border-2 border-gray-300 box-shadow-md duration-[0.5s] hover:-translate-y-1 hover:bg-gray-100 w-[100%]"
+              data-cart="5"
+
+            >
+              <a               data-show="5"
+
+              class="to_item_page w-full h-[80%] overflow-hidden"
+                ><img
+                  class="rounded-lg duration-200 hover:scale-[1.2] cursor-pointer"
+                  src="img/house_6.jpg"
+                  alt=""
+              /></a>
+              <div
+                class="price_favorit h-[10%] mt-[5px] flex justify-between w-full mx-auto"
+              >
+                <h4>230.000.00</h4>
+                <i
+                  class="fa-solid fa-heart cursor-pointer duration-200 btn_add_cart heart_list"
+                ></i>
+              </div>
+              <div class="bottom h=[28%] w-full">
+                <h5 class="text-[15px] mt-[0]">Apartmet T1 na Ratina</h5>
+                <p class="text-[12px] text-gray-400">Choose as you like</p>
+                <div class="volum flex gap-[10px] justify-between">
+                  <a><i class="fa-solid fa-house"></i> 280 M² </a>
+                  <a> <i class="fa-solid fa-square-parking"></i> 2</a>
+                  <a> <i class="fa-solid fa-person-swimming"></i> 1</a>
+                </div>
+                <div class="location flex justify-between text-[18px]">
+                  <a>Califonia</a>
+                  <a>
+                    <span class="delete_from_cart hidden">Delet</span>
+                    <i
+                      class="fa-solid fa-location-dot duration-200 hover:text-cyan-700 cursor-pointer text-[20px]"
+                    ></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div
+              class="item single_item my_center flex-col h-[300px] p-[5px] border-2 border-gray-300 box-shadow-md duration-[0.5s] hover:-translate-y-1 hover:bg-gray-100 w-[100%]"
+              data-cart="6"
+
+            >
+              <a               data-show="6"
+ class="to_item_page w-full h-[80%] overflow-hidden"
+                ><img
+                  class="rounded-lg duration-200 hover:scale-[1.2] cursor-pointer"
+                  src="img/house_7.jpg"
+                  alt=""
+              /></a>
+              <div
+                class="price_favorit h-[10%] mt-[5px] flex justify-between w-full mx-auto"
+              >
+                <h4>230.000.00</h4>
+                <i
+                  class="fa-solid fa-heart cursor-pointer duration-200 btn_add_cart heart_list"
+                ></i>
+              </div>
+              <div class="bottom h=[28%] w-full">
+                <h5 class="text-[15px] mt-[0]">Apartmet T1 na Ratina</h5>
+                <p class="text-[12px] text-gray-400">Choose as you like</p>
+                <div class="volum flex gap-[10px] justify-between">
+                  <a><i class="fa-solid fa-house"></i> 280 M² </a>
+                  <a> <i class="fa-solid fa-square-parking"></i> 2</a>
+                  <a> <i class="fa-solid fa-person-swimming"></i> 1</a>
+                </div>
+                <div class="location flex justify-between text-[18px]">
+                  <a>Califonia</a>
+                  <a>
+                    <span class="delete_from_cart hidden">Delet</span>
+                    <i
+                      class="fa-solid fa-location-dot duration-200 hover:text-cyan-700 cursor-pointer text-[20px]"
+                    ></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div
+              class="item single_item my_center flex-col h-[300px] p-[5px] border-2 border-gray-300 box-shadow-md duration-[0.5s] hover:-translate-y-1 hover:bg-gray-100 w-[100%]"
+              data-cart="7"
+              
+            >
+              <a               data-show="7"
+ class="to_item_page w-full h-[80%] overflow-hidden"
+                ><img
+                  class="rounded-lg duration-200 hover:scale-[1.2] cursor-pointer"
+                  src="img/house_8.jpg"
+                  alt=""
+              /></a>
+              <div
+                class="price_favorit h-[10%] mt-[5px] flex justify-between w-full mx-auto"
+              >
+                <h4>230.000.00</h4>
+                <i
+                  class="fa-solid fa-heart cursor-pointer duration-200 btn_add_cart heart_list"
+                ></i>
+              </div>
+              <div class="bottom h=[28%] w-full">
+                <h5 class="text-[15px] mt-[0]">Apartmet T1 na Ratina</h5>
+                <p class="text-[12px] text-gray-400">Choose as you like</p>
+                <div class="volum flex gap-[10px] justify-between">
+                  <a><i class="fa-solid fa-house"></i> 280 M² </a>
+                  <a> <i class="fa-solid fa-square-parking"></i> 2</a>
+                  <a> <i class="fa-solid fa-person-swimming"></i> 1</a>
+                </div>
+                <div class="location flex justify-between text-[18px]">
+                  <a>Califonia</a>
+                  <a>
+                    <span class="delete_from_cart hidden">Delet</span>
+                    <i
+                      class="fa-solid fa-location-dot duration-200 hover:text-cyan-700 cursor-pointer text-[20px]"
+                    ></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div
+              class="item single_item my_center flex-col h-[300px] p-[5px] border-2 border-gray-300 box-shadow-md duration-[0.5s] hover:-translate-y-1 hover:bg-gray-100 w-[100%]"
+              data-cart="8"
+
+            >
+              <a               data-show="8"
+ class="to_item_page w-full h-[80%] overflow-hidden"
+                ><img
+                  class="rounded-lg duration-200 hover:scale-[1.2] cursor-pointer"
+                  src="img/house_9.jpg"
+                  alt=""
+              /></a>
+              <div
+                class="price_favorit h-[10%] mt-[5px] flex justify-between w-full mx-auto"
+              >
+                <h4>230.000.00</h4>
+                <i
+                  class="fa-solid fa-heart cursor-pointer duration-200 btn_add_cart heart_list"
+                ></i>
+              </div>
+              <div class="bottom h=[28%] w-full">
+                <h5 class="text-[15px] mt-[0]">Apartmet T1 na Ratina</h5>
+                <p class="text-[12px] text-gray-400">Choose as you like</p>
+                <div class="volum flex gap-[10px] justify-between">
+                  <a><i class="fa-solid fa-house"></i> 280 M² </a>
+                  <a> <i class="fa-solid fa-square-parking"></i> 2</a>
+                  <a> <i class="fa-solid fa-person-swimming"></i> 1</a>
+                </div>
+                <div class="location flex justify-between text-[18px]">
+                  <a>Califonia</a>
+                  <a>
+                    <span class="delete_from_cart hidden">Delet</span>
+                    <i
+                      class="fa-solid fa-location-dot duration-200 hover:text-cyan-700 cursor-pointer text-[20px]"
+                    ></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+          </div> -->
+   <div
+            class="box_items cata-1 w-full mt-[25px] font-bold mx-auto "
+          >
+            <div
+              class="item single_item my_center flex-col h-[300px] p-[5px] border-2 border-gray-300 box-shadow-md duration-[0.5s] hover:-translate-y-1 hover:bg-gray-100 w-[100%]"
+              data-cart="1"
+            >
+              <a 
+              class="to_item_page w-full h-[80%] overflow-hidden"
+            data-show="9"  
+                ><img
+                  class="rounded-lg duration-200 hover:scale-[1.2] cursor-pointer"
+                  src="img/house_2.jpg"
+                  alt=""
+              /></a>
+              <div
+                class="price_favorit h-[10%] mt-[5px] flex justify-between w-full mx-auto"
+              >
+                <h4>230.000.00</h4>
+                <i
+                  class="fa-solid fa-heart cursor-pointer duration-200 btn_add_cart heart_list"
+                ></i>
+              </div>
+              <div class="bottom h=[28%] w-full">
+                <h5 class="text-[15px] mt-[0]">Apartmet T1 na Ratina</h5>
+                <p class="text-[12px] text-gray-400">Choose as you like</p>
+                <div class="volum flex gap-[10px] justify-between">
+                  <a><i class="fa-solid fa-house"></i> 280 M² </a>
+                  <a> <i class="fa-solid fa-square-parking"></i> 2</a>
+                  <a> <i class="fa-solid fa-person-swimming"></i> 1</a>
+                </div>
+                <div class="location flex justify-between text-[18px]">
+                  <a>Califonia</a>
+                  <a>
+                    <span class="delete_from_cart hidden">Delet</span>
+                    <i
+                      class="fa-solid fa-location-dot duration-200 hover:text-cyan-700 cursor-pointer text-[20px]"
+                    ></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div
+              class="item single_item my_center flex-col h-[300px] p-[5px] border-2 border-gray-300 box-shadow-md duration-[0.5s] hover:-translate-y-1 hover:bg-gray-100 w-[100%]"
+              data-cart="2"
+            >
+              <a class="to_item_page w-full h-[80%] overflow-hidden"
+            data-show="10"  
+
+                ><img
+                  class="rounded-lg duration-200 hover:scale-[1.2] cursor-pointer"
+                  src="img/house_2.jpg"
+                  alt=""
+              /></a>
+              <div
+                class="price_favorit h-[10%] mt-[5px] flex justify-between w-full mx-auto"
+              >
+                <h4>230.000.00</h4>
+                <i
+                  class="fa-solid fa-heart cursor-pointer duration-200 btn_add_cart heart_list"
+                ></i>
+              </div>
+              <div class="bottom h=[28%] w-full">
+                <h5 class="text-[15px] mt-[0]">Apartmet T1 na Ratina</h5>
+                <p class="text-[12px] text-gray-400">Choose as you like</p>
+                <div class="volum flex gap-[10px] justify-between">
+                  <a><i class="fa-solid fa-house"></i> 280 M² </a>
+                  <a> <i class="fa-solid fa-square-parking"></i> 2</a>
+                  <a> <i class="fa-solid fa-person-swimming"></i> 1</a>
+                </div>
+                <div class="location flex justify-between text-[18px]">
+                  <a>Califonia</a>
+                  <a>
+                    <span class="delete_from_cart hidden">Delet</span>
+                    <i
+                      class="fa-solid fa-location-dot duration-200 hover:text-cyan-700 cursor-pointer text-[20px]"
+                    ></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div
+              class="item single_item my_center flex-col h-[300px] p-[5px] border-2 border-gray-300 box-shadow-md duration-[0.5s] hover:-translate-y-1 hover:bg-gray-100 w-[100%]"
+              data-cart="3"
+            >
+              <a class="to_item_page w-full h-[80%] overflow-hidden"
+            data-show="11"  
+
+                ><img
+                  class="rounded-lg duration-200 hover:scale-[1.2] cursor-pointer"
+                  src="img/house_5.jpg"
+                  alt=""
+              /></a>
+              <div
+                class="price_favorit h-[10%] mt-[5px] flex justify-between w-full mx-auto"
+              >
+                <h4>230.000.00</h4>
+                <i
+                  class="fa-solid fa-heart cursor-pointer duration-200 btn_add_cart heart_list"
+                ></i>
+              </div>
+              <div class="bottom h=[28%] w-full">
+                <h5 class="text-[15px] mt-[0]">Apartmet T1 na Ratina</h5>
+                <p class="text-[12px] text-gray-400">Choose as you like</p>
+                <div class="volum flex gap-[10px] justify-between">
+                  <a><i class="fa-solid fa-house"></i> 280 M² </a>
+                  <a> <i class="fa-solid fa-square-parking"></i> 2</a>
+                  <a> <i class="fa-solid fa-person-swimming"></i> 1</a>
+                </div>
+                <div class="location flex justify-between text-[18px]">
+                  <a>Califonia</a>
+                  <a>
+                    <span class="delete_from_cart hidden">Delet</span>
+                    <i
+                      class="fa-solid fa-location-dot duration-200 hover:text-cyan-700 cursor-pointer text-[20px]"
+                    ></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div
+              class="item single_item my_center flex-col h-[300px] p-[5px] border-2 border-gray-300 box-shadow-md duration-[0.5s] hover:-translate-y-1 hover:bg-gray-100 w-[100%]"
+              data-cart="4"
+            >
+              <a
+            data-show="12"  
+               class="to_item_page w-full h-[80%] overflow-hidden"
+                ><img
+                  class="rounded-lg duration-200 hover:scale-[1.2] cursor-pointer"
+                  src="img/house_1.jpg"
+                  alt=""
+              /></a>
+              <div
+                class="price_favorit h-[10%] mt-[5px] flex justify-between w-full mx-auto"
+              >
+                <h4>230.000.00</h4>
+                <i
+                  class="fa-solid fa-heart cursor-pointer duration-200 btn_add_cart heart_list"
+                ></i>
+              </div>
+              <div class="bottom h=[28%] w-full">
+                <h5 class="text-[15px] mt-[0]">Apartmet T1 na Ratina</h5>
+                <p class="text-[12px] text-gray-400">Choose as you like</p>
+                <div class="volum flex gap-[10px] justify-between">
+                  <a><i class="fa-solid fa-house"></i> 280 M² </a>
+                  <a> <i class="fa-solid fa-square-parking"></i> 2</a>
+                  <a> <i class="fa-solid fa-person-swimming"></i> 1</a>
+                </div>
+                <div class="location flex justify-between text-[18px]">
+                  <a>Califonia</a>
+                  <a>
+                    <span class="delete_from_cart hidden">Delet</span>
+                    <i
+                      class="fa-solid fa-location-dot duration-200 hover:text-cyan-700 cursor-pointer text-[20px]"
+                    ></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div
+              class="item single_item my_center flex-col h-[300px] p-[5px] border-2 border-gray-300 box-shadow-md duration-[0.5s] hover:-translate-y-1 hover:bg-gray-100 w-[100%]"
+              data-cart="5"
+            >
+              <a class="to_item_page w-full h-[80%] overflow-hidden"
+            data-show="13"  
+
+                ><img
+                  class="rounded-lg duration-200 hover:scale-[1.2] cursor-pointer"
+                  src="img/house_6.jpg"
+                  alt=""
+              /></a>
+              <div
+                class="price_favorit h-[10%] mt-[5px] flex justify-between w-full mx-auto"
+              >
+                <h4>230.000.00</h4>
+                <i
+                  class="fa-solid fa-heart cursor-pointer duration-200 btn_add_cart heart_list"
+                ></i>
+              </div>
+              <div class="bottom h=[28%] w-full">
+                <h5 class="text-[15px] mt-[0]">Apartmet T1 na Ratina</h5>
+                <p class="text-[12px] text-gray-400">Choose as you like</p>
+                <div class="volum flex gap-[10px] justify-between">
+                  <a><i class="fa-solid fa-house"></i> 280 M² </a>
+                  <a> <i class="fa-solid fa-square-parking"></i> 2</a>
+                  <a> <i class="fa-solid fa-person-swimming"></i> 1</a>
+                </div>
+                <div class="location flex justify-between text-[18px]">
+                  <a>Califonia</a>
+                  <a>
+                    <span class="delete_from_cart hidden">Delet</span>
+                    <i
+                      class="fa-solid fa-location-dot duration-200 hover:text-cyan-700 cursor-pointer text-[20px]"
+                    ></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div
+              class="item single_item my_center flex-col h-[300px] p-[5px] border-2 border-gray-300 box-shadow-md duration-[0.5s] hover:-translate-y-1 hover:bg-gray-100 w-[100%]"
+              data-cart="6"
+            >
+              <a class="to_item_page w-full h-[80%] overflow-hidden"
+            data-show="14"  
+
+                ><img
+                  class="rounded-lg duration-200 hover:scale-[1.2] cursor-pointer"
+                  src="img/house_7.jpg"
+                  alt=""
+              /></a>
+              <div
+                class="price_favorit h-[10%] mt-[5px] flex justify-between w-full mx-auto"
+              >
+                <h4>230.000.00</h4>
+                <i
+                  class="fa-solid fa-heart cursor-pointer duration-200 btn_add_cart heart_list"
+                ></i>
+              </div>
+              <div class="bottom h=[28%] w-full">
+                <h5 class="text-[15px] mt-[0]">Apartmet T1 na Ratina</h5>
+                <p class="text-[12px] text-gray-400">Choose as you like</p>
+                <div class="volum flex gap-[10px] justify-between">
+                  <a><i class="fa-solid fa-house"></i> 280 M² </a>
+                  <a> <i class="fa-solid fa-square-parking"></i> 2</a>
+                  <a> <i class="fa-solid fa-person-swimming"></i> 1</a>
+                </div>
+                <div class="location flex justify-between text-[18px]">
+                  <a>Califonia</a>
+                  <a>
+                    <span class="delete_from_cart hidden">Delet</span>
+                    <i
+                      class="fa-solid fa-location-dot duration-200 hover:text-cyan-700 cursor-pointer text-[20px]"
+                    ></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div
+              class="item single_item my_center flex-col h-[300px] p-[5px] border-2 border-gray-300 box-shadow-md duration-[0.5s] hover:-translate-y-1 hover:bg-gray-100 w-[100%]"
+              data-cart="7"
+            >
+              <a class="to_item_page w-full h-[80%] overflow-hidden"
+            data-show="15"  
+
+                ><img
+                  class="rounded-lg duration-200 hover:scale-[1.2] cursor-pointer"
+                  src="img/house_8.jpg"
+                  alt=""
+              /></a>
+              <div
+                class="price_favorit h-[10%] mt-[5px] flex justify-between w-full mx-auto"
+              >
+                <h4>230.000.00</h4>
+                <i
+                  class="fa-solid fa-heart cursor-pointer duration-200 btn_add_cart heart_list"
+                ></i>
+              </div>
+              <div class="bottom h=[28%] w-full">
+                <h5 class="text-[15px] mt-[0]">Apartmet T1 na Ratina</h5>
+                <p class="text-[12px] text-gray-400">Choose as you like</p>
+                <div class="volum flex gap-[10px] justify-between">
+                  <a><i class="fa-solid fa-house"></i> 280 M² </a>
+                  <a> <i class="fa-solid fa-square-parking"></i> 2</a>
+                  <a> <i class="fa-solid fa-person-swimming"></i> 1</a>
+                </div>
+                <div class="location flex justify-between text-[18px]">
+                  <a>Califonia</a>
+                  <a>
+                    <span class="delete_from_cart hidden">Delet</span>
+                    <i
+                      class="fa-solid fa-location-dot duration-200 hover:text-cyan-700 cursor-pointer text-[20px]"
+                    ></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div
+              class="item single_item my_center flex-col h-[300px] p-[5px] border-2 border-gray-300 box-shadow-md duration-[0.5s] hover:-translate-y-1 hover:bg-gray-100 w-[100%]"
+              data-cart="8"
+            >
+              <a class="to_item_page w-full h-[80%] overflow-hidden"
+            data-show="16"  
+
+                ><img
+                  class="rounded-lg duration-200 hover:scale-[1.2] cursor-pointer"
+                  src="img/house_9.jpg"
+                  alt=""
+              /></a>
+              <div
+                class="price_favorit h-[10%] mt-[5px] flex justify-between w-full mx-auto"
+              >
+                <h4>230.000.00</h4>
+                <i
+                  class="fa-solid fa-heart cursor-pointer duration-200 btn_add_cart heart_list"
+                ></i>
+              </div>
+              <div class="bottom h=[28%] w-full">
+                <h5 class="text-[15px] mt-[0]">Apartmet T1 na Ratina</h5>
+                <p class="text-[12px] text-gray-400">Choose as you like</p>
+                <div class="volum flex gap-[10px] justify-between">
+                  <a><i class="fa-solid fa-house"></i> 280 M² </a>
+                  <a> <i class="fa-solid fa-square-parking"></i> 2</a>
+                  <a> <i class="fa-solid fa-person-swimming"></i> 1</a>
+                </div>
+                <div class="location flex justify-between text-[18px]">
+                  <a>Califonia</a>
+                  <a>
+                    <span class="delete_from_cart hidden">Delet</span>
+                    <i
+                      class="fa-solid fa-location-dot duration-200 hover:text-cyan-700 cursor-pointer text-[20px]"
+                    ></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="box_items cata-2 w-full mt-[25px] font-bold mx-auto active"
+          >
+            <div
+              class="item single_item my_center flex-col h-[300px] p-[5px] border-2 border-gray-300 box-shadow-md duration-[0.5s] hover:-translate-y-1 hover:bg-gray-100 w-[100%]"
+              data-cart="1"
+            >
+              <a 
+              class="to_item_page w-full h-[80%] overflow-hidden"
+            data-show="9"  
+                ><img
+                  class="rounded-lg duration-200 hover:scale-[1.2] cursor-pointer"
+                  src="img/house_2.jpg"
+                  alt=""
+              /></a>
+              <div
+                class="price_favorit h-[10%] mt-[5px] flex justify-between w-full mx-auto"
+              >
+                <h4>230.000.00</h4>
+                <i
+                  class="fa-solid fa-heart cursor-pointer duration-200 btn_add_cart heart_list"
+                ></i>
+              </div>
+              <div class="bottom h=[28%] w-full">
+                <h5 class="text-[15px] mt-[0]">Apartmet T1 na Ratina</h5>
+                <p class="text-[12px] text-gray-400">Choose as you like</p>
+                <div class="volum flex gap-[10px] justify-between">
+                  <a><i class="fa-solid fa-house"></i> 280 M² </a>
+                  <a> <i class="fa-solid fa-square-parking"></i> 2</a>
+                  <a> <i class="fa-solid fa-person-swimming"></i> 1</a>
+                </div>
+                <div class="location flex justify-between text-[18px]">
+                  <a>Califonia</a>
+                  <a>
+                    <span class="delete_from_cart hidden">Delet</span>
+                    <i
+                      class="fa-solid fa-location-dot duration-200 hover:text-cyan-700 cursor-pointer text-[20px]"
+                    ></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div
+              class="item single_item my_center flex-col h-[300px] p-[5px] border-2 border-gray-300 box-shadow-md duration-[0.5s] hover:-translate-y-1 hover:bg-gray-100 w-[100%]"
+              data-cart="2"
+            >
+              <a class="to_item_page w-full h-[80%] overflow-hidden"
+            data-show="10"  
+
+                ><img
+                  class="rounded-lg duration-200 hover:scale-[1.2] cursor-pointer"
+                  src="img/house_2.jpg"
+                  alt=""
+              /></a>
+              <div
+                class="price_favorit h-[10%] mt-[5px] flex justify-between w-full mx-auto"
+              >
+                <h4>230.000.00</h4>
+                <i
+                  class="fa-solid fa-heart cursor-pointer duration-200 btn_add_cart heart_list"
+                ></i>
+              </div>
+              <div class="bottom h=[28%] w-full">
+                <h5 class="text-[15px] mt-[0]">Apartmet T1 na Ratina</h5>
+                <p class="text-[12px] text-gray-400">Choose as you like</p>
+                <div class="volum flex gap-[10px] justify-between">
+                  <a><i class="fa-solid fa-house"></i> 280 M² </a>
+                  <a> <i class="fa-solid fa-square-parking"></i> 2</a>
+                  <a> <i class="fa-solid fa-person-swimming"></i> 1</a>
+                </div>
+                <div class="location flex justify-between text-[18px]">
+                  <a>Califonia</a>
+                  <a>
+                    <span class="delete_from_cart hidden">Delet</span>
+                    <i
+                      class="fa-solid fa-location-dot duration-200 hover:text-cyan-700 cursor-pointer text-[20px]"
+                    ></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div
+              class="item single_item my_center flex-col h-[300px] p-[5px] border-2 border-gray-300 box-shadow-md duration-[0.5s] hover:-translate-y-1 hover:bg-gray-100 w-[100%]"
+              data-cart="3"
+            >
+              <a class="to_item_page w-full h-[80%] overflow-hidden"
+            data-show="11"  
+
+                ><img
+                  class="rounded-lg duration-200 hover:scale-[1.2] cursor-pointer"
+                  src="img/house_5.jpg"
+                  alt=""
+              /></a>
+              <div
+                class="price_favorit h-[10%] mt-[5px] flex justify-between w-full mx-auto"
+              >
+                <h4>230.000.00</h4>
+                <i
+                  class="fa-solid fa-heart cursor-pointer duration-200 btn_add_cart heart_list"
+                ></i>
+              </div>
+              <div class="bottom h=[28%] w-full">
+                <h5 class="text-[15px] mt-[0]">Apartmet T1 na Ratina</h5>
+                <p class="text-[12px] text-gray-400">Choose as you like</p>
+                <div class="volum flex gap-[10px] justify-between">
+                  <a><i class="fa-solid fa-house"></i> 280 M² </a>
+                  <a> <i class="fa-solid fa-square-parking"></i> 2</a>
+                  <a> <i class="fa-solid fa-person-swimming"></i> 1</a>
+                </div>
+                <div class="location flex justify-between text-[18px]">
+                  <a>Califonia</a>
+                  <a>
+                    <span class="delete_from_cart hidden">Delet</span>
+                    <i
+                      class="fa-solid fa-location-dot duration-200 hover:text-cyan-700 cursor-pointer text-[20px]"
+                    ></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div
+              class="item single_item my_center flex-col h-[300px] p-[5px] border-2 border-gray-300 box-shadow-md duration-[0.5s] hover:-translate-y-1 hover:bg-gray-100 w-[100%]"
+              data-cart="4"
+            >
+              <a
+            data-show="12"  
+               class="to_item_page w-full h-[80%] overflow-hidden"
+                ><img
+                  class="rounded-lg duration-200 hover:scale-[1.2] cursor-pointer"
+                  src="img/house_1.jpg"
+                  alt=""
+              /></a>
+              <div
+                class="price_favorit h-[10%] mt-[5px] flex justify-between w-full mx-auto"
+              >
+                <h4>230.000.00</h4>
+                <i
+                  class="fa-solid fa-heart cursor-pointer duration-200 btn_add_cart heart_list"
+                ></i>
+              </div>
+              <div class="bottom h=[28%] w-full">
+                <h5 class="text-[15px] mt-[0]">Apartmet T1 na Ratina</h5>
+                <p class="text-[12px] text-gray-400">Choose as you like</p>
+                <div class="volum flex gap-[10px] justify-between">
+                  <a><i class="fa-solid fa-house"></i> 280 M² </a>
+                  <a> <i class="fa-solid fa-square-parking"></i> 2</a>
+                  <a> <i class="fa-solid fa-person-swimming"></i> 1</a>
+                </div>
+                <div class="location flex justify-between text-[18px]">
+                  <a>Califonia</a>
+                  <a>
+                    <span class="delete_from_cart hidden">Delet</span>
+                    <i
+                      class="fa-solid fa-location-dot duration-200 hover:text-cyan-700 cursor-pointer text-[20px]"
+                    ></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div
+              class="item single_item my_center flex-col h-[300px] p-[5px] border-2 border-gray-300 box-shadow-md duration-[0.5s] hover:-translate-y-1 hover:bg-gray-100 w-[100%]"
+              data-cart="5"
+            >
+              <a class="to_item_page w-full h-[80%] overflow-hidden"
+            data-show="13"  
+
+                ><img
+                  class="rounded-lg duration-200 hover:scale-[1.2] cursor-pointer"
+                  src="img/house_6.jpg"
+                  alt=""
+              /></a>
+              <div
+                class="price_favorit h-[10%] mt-[5px] flex justify-between w-full mx-auto"
+              >
+                <h4>230.000.00</h4>
+                <i
+                  class="fa-solid fa-heart cursor-pointer duration-200 btn_add_cart heart_list"
+                ></i>
+              </div>
+              <div class="bottom h=[28%] w-full">
+                <h5 class="text-[15px] mt-[0]">Apartmet T1 na Ratina</h5>
+                <p class="text-[12px] text-gray-400">Choose as you like</p>
+                <div class="volum flex gap-[10px] justify-between">
+                  <a><i class="fa-solid fa-house"></i> 280 M² </a>
+                  <a> <i class="fa-solid fa-square-parking"></i> 2</a>
+                  <a> <i class="fa-solid fa-person-swimming"></i> 1</a>
+                </div>
+                <div class="location flex justify-between text-[18px]">
+                  <a>Califonia</a>
+                  <a>
+                    <span class="delete_from_cart hidden">Delet</span>
+                    <i
+                      class="fa-solid fa-location-dot duration-200 hover:text-cyan-700 cursor-pointer text-[20px]"
+                    ></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div
+              class="item single_item my_center flex-col h-[300px] p-[5px] border-2 border-gray-300 box-shadow-md duration-[0.5s] hover:-translate-y-1 hover:bg-gray-100 w-[100%]"
+              data-cart="6"
+            >
+              <a class="to_item_page w-full h-[80%] overflow-hidden"
+            data-show="14"  
+
+                ><img
+                  class="rounded-lg duration-200 hover:scale-[1.2] cursor-pointer"
+                  src="img/house_7.jpg"
+                  alt=""
+              /></a>
+              <div
+                class="price_favorit h-[10%] mt-[5px] flex justify-between w-full mx-auto"
+              >
+                <h4>230.000.00</h4>
+                <i
+                  class="fa-solid fa-heart cursor-pointer duration-200 btn_add_cart heart_list"
+                ></i>
+              </div>
+              <div class="bottom h=[28%] w-full">
+                <h5 class="text-[15px] mt-[0]">Apartmet T1 na Ratina</h5>
+                <p class="text-[12px] text-gray-400">Choose as you like</p>
+                <div class="volum flex gap-[10px] justify-between">
+                  <a><i class="fa-solid fa-house"></i> 280 M² </a>
+                  <a> <i class="fa-solid fa-square-parking"></i> 2</a>
+                  <a> <i class="fa-solid fa-person-swimming"></i> 1</a>
+                </div>
+                <div class="location flex justify-between text-[18px]">
+                  <a>Califonia</a>
+                  <a>
+                    <span class="delete_from_cart hidden">Delet</span>
+                    <i
+                      class="fa-solid fa-location-dot duration-200 hover:text-cyan-700 cursor-pointer text-[20px]"
+                    ></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div
+              class="item single_item my_center flex-col h-[300px] p-[5px] border-2 border-gray-300 box-shadow-md duration-[0.5s] hover:-translate-y-1 hover:bg-gray-100 w-[100%]"
+              data-cart="7"
+            >
+              <a class="to_item_page w-full h-[80%] overflow-hidden"
+            data-show="15"  
+
+                ><img
+                  class="rounded-lg duration-200 hover:scale-[1.2] cursor-pointer"
+                  src="img/house_8.jpg"
+                  alt=""
+              /></a>
+              <div
+                class="price_favorit h-[10%] mt-[5px] flex justify-between w-full mx-auto"
+              >
+                <h4>230.000.00</h4>
+                <i
+                  class="fa-solid fa-heart cursor-pointer duration-200 btn_add_cart heart_list"
+                ></i>
+              </div>
+              <div class="bottom h=[28%] w-full">
+                <h5 class="text-[15px] mt-[0]">Apartmet T1 na Ratina</h5>
+                <p class="text-[12px] text-gray-400">Choose as you like</p>
+                <div class="volum flex gap-[10px] justify-between">
+                  <a><i class="fa-solid fa-house"></i> 280 M² </a>
+                  <a> <i class="fa-solid fa-square-parking"></i> 2</a>
+                  <a> <i class="fa-solid fa-person-swimming"></i> 1</a>
+                </div>
+                <div class="location flex justify-between text-[18px]">
+                  <a>Califonia</a>
+                  <a>
+                    <span class="delete_from_cart hidden">Delet</span>
+                    <i
+                      class="fa-solid fa-location-dot duration-200 hover:text-cyan-700 cursor-pointer text-[20px]"
+                    ></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div
+              class="item single_item my_center flex-col h-[300px] p-[5px] border-2 border-gray-300 box-shadow-md duration-[0.5s] hover:-translate-y-1 hover:bg-gray-100 w-[100%]"
+              data-cart="8"
+            >
+              <a class="to_item_page w-full h-[80%] overflow-hidden"
+            data-show="16"  
+
+                ><img
+                  class="rounded-lg duration-200 hover:scale-[1.2] cursor-pointer"
+                  src="img/house_9.jpg"
+                  alt=""
+              /></a>
+              <div
+                class="price_favorit h-[10%] mt-[5px] flex justify-between w-full mx-auto"
+              >
+                <h4>230.000.00</h4>
+                <i
+                  class="fa-solid fa-heart cursor-pointer duration-200 btn_add_cart heart_list"
+                ></i>
+              </div>
+              <div class="bottom h=[28%] w-full">
+                <h5 class="text-[15px] mt-[0]">Apartmet T1 na Ratina</h5>
+                <p class="text-[12px] text-gray-400">Choose as you like</p>
+                <div class="volum flex gap-[10px] justify-between">
+                  <a><i class="fa-solid fa-house"></i> 280 M² </a>
+                  <a> <i class="fa-solid fa-square-parking"></i> 2</a>
+                  <a> <i class="fa-solid fa-person-swimming"></i> 1</a>
+                </div>
+                <div class="location flex justify-between text-[18px]">
+                  <a>Califonia</a>
+                  <a>
+                    <span class="delete_from_cart hidden">Delet</span>
+                    <i
+                      class="fa-solid fa-location-dot duration-200 hover:text-cyan-700 cursor-pointer text-[20px]"
+                    ></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="box_items cata-3 w-full mt-[25px] font-bold mx-auto active"
+          >
+            <div
+              class="item single_item my_center flex-col h-[300px] p-[5px] border-2 border-gray-300 box-shadow-md duration-[0.5s] hover:-translate-y-1 hover:bg-gray-100 w-[100%]"
+              data-cart="1"
+            >
+              <a class="to_item_page w-full h-[80%] overflow-hidden"
+            data-show="17"  
+
+                ><img
+                  class="rounded-lg duration-200 hover:scale-[1.2] cursor-pointer"
+                  src="img/house_3.jpg"
+                  alt=""
+              /></a>
+              <div
+                class="price_favorit h-[10%] mt-[5px] flex justify-between w-full mx-auto"
+              >
+                <h4>230.000.00</h4>
+                <i
+                  class="fa-solid fa-heart cursor-pointer duration-200 btn_add_cart heart_list"
+                ></i>
+              </div>
+              <div class="bottom h=[28%] w-full">
+                <h5 class="text-[15px] mt-[0]">Apartmet T1 na Ratina</h5>
+                <p class="text-[12px] text-gray-400">Choose as you like</p>
+                <div class="volum flex gap-[10px] justify-between">
+                  <a><i class="fa-solid fa-house"></i> 280 M² </a>
+                  <a> <i class="fa-solid fa-square-parking"></i> 2</a>
+                  <a> <i class="fa-solid fa-person-swimming"></i> 1</a>
+                </div>
+                <div class="location flex justify-between text-[18px]">
+                  <a>Califonia</a>
+                  <a>
+                    <span class="delete_from_cart hidden">Delet</span>
+                    <i
+                      class="fa-solid fa-location-dot duration-200 hover:text-cyan-700 cursor-pointer text-[20px]"
+                    ></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div
+              class="item single_item my_center flex-col h-[300px] p-[5px] border-2 border-gray-300 box-shadow-md duration-[0.5s] hover:-translate-y-1 hover:bg-gray-100 w-[100%]"
+              data-cart="2"
+            >
+              <a class="to_item_page w-full h-[80%] overflow-hidden"
+            data-show="18"  
+
+                ><img
+                  class="rounded-lg duration-200 hover:scale-[1.2] cursor-pointer"
+                  src="img/house_2.jpg"
+                  alt=""
+              /></a>
+              <div
+                class="price_favorit h-[10%] mt-[5px] flex justify-between w-full mx-auto"
+              >
+                <h4>230.000.00</h4>
+                <i
+                  class="fa-solid fa-heart cursor-pointer duration-200 btn_add_cart heart_list"
+                ></i>
+              </div>
+              <div class="bottom h=[28%] w-full">
+                <h5 class="text-[15px] mt-[0]">Apartmet T1 na Ratina</h5>
+                <p class="text-[12px] text-gray-400">Choose as you like</p>
+                <div class="volum flex gap-[10px] justify-between">
+                  <a><i class="fa-solid fa-house"></i> 280 M² </a>
+                  <a> <i class="fa-solid fa-square-parking"></i> 2</a>
+                  <a> <i class="fa-solid fa-person-swimming"></i> 1</a>
+                </div>
+                <div class="location flex justify-between text-[18px]">
+                  <a>Califonia</a>
+                  <a>
+                    <span class="delete_from_cart hidden">Delet</span>
+                    <i
+                      class="fa-solid fa-location-dot duration-200 hover:text-cyan-700 cursor-pointer text-[20px]"
+                    ></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div
+              class="item single_item my_center flex-col h-[300px] p-[5px] border-2 border-gray-300 box-shadow-md duration-[0.5s] hover:-translate-y-1 hover:bg-gray-100 w-[100%]"
+              data-cart="3"
+            >
+              <a class=" to_item_page w-full h-[80%] overflow-hidden"
+            data-show="19"  
+
+                ><img
+                  class="rounded-lg duration-200 hover:scale-[1.2] cursor-pointer"
+                  src="img/house_5.jpg"
+                  alt=""
+              /></a>
+              <div
+                class="price_favorit h-[10%] mt-[5px] flex justify-between w-full mx-auto"
+              >
+                <h4>230.000.00</h4>
+                <i
+                  class="fa-solid fa-heart cursor-pointer duration-200 btn_add_cart heart_list"
+                ></i>
+              </div>
+              <div class="bottom h=[28%] w-full">
+                <h5 class="text-[15px] mt-[0]">Apartmet T1 na Ratina</h5>
+                <p class="text-[12px] text-gray-400">Choose as you like</p>
+                <div class="volum flex gap-[10px] justify-between">
+                  <a><i class="fa-solid fa-house"></i> 280 M² </a>
+                  <a> <i class="fa-solid fa-square-parking"></i> 2</a>
+                  <a> <i class="fa-solid fa-person-swimming"></i> 1</a>
+                </div>
+                <div class="location flex justify-between text-[18px]">
+                  <a>Califonia</a>
+                  <a>
+                    <span class="delete_from_cart hidden">Delet</span>
+                    <i
+                      class="fa-solid fa-location-dot duration-200 hover:text-cyan-700 cursor-pointer text-[20px]"
+                    ></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div
+              class="item single_item my_center flex-col h-[300px] p-[5px] border-2 border-gray-300 box-shadow-md duration-[0.5s] hover:-translate-y-1 hover:bg-gray-100 w-[100%]"
+              data-cart="4"
+            >
+              <a class="to_item_page w-full h-[80%] overflow-hidden"
+            data-show="20"  
+
+                ><img
+                  class="rounded-lg duration-200 hover:scale-[1.2] cursor-pointer"
+                  src="img/house_1.jpg"
+                  alt=""
+              /></a>
+              <div
+                class="price_favorit h-[10%] mt-[5px] flex justify-between w-full mx-auto"
+              >
+                <h4>230.000.00</h4>
+                <i
+                  class="fa-solid fa-heart cursor-pointer duration-200 btn_add_cart heart_list"
+                ></i>
+              </div>
+              <div class="bottom h=[28%] w-full">
+                <h5 class="text-[15px] mt-[0]">Apartmet T1 na Ratina</h5>
+                <p class="text-[12px] text-gray-400">Choose as you like</p>
+                <div class="volum flex gap-[10px] justify-between">
+                  <a><i class="fa-solid fa-house"></i> 280 M² </a>
+                  <a> <i class="fa-solid fa-square-parking"></i> 2</a>
+                  <a> <i class="fa-solid fa-person-swimming"></i> 1</a>
+                </div>
+                <div class="location flex justify-between text-[18px]">
+                  <a>Califonia</a>
+                  <a>
+                    <span class="delete_from_cart hidden">Delet</span>
+                    <i
+                      class="fa-solid fa-location-dot duration-200 hover:text-cyan-700 cursor-pointer text-[20px]"
+                    ></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div
+              class="item single_item my_center flex-col h-[300px] p-[5px] border-2 border-gray-300 box-shadow-md duration-[0.5s] hover:-translate-y-1 hover:bg-gray-100 w-[100%]"
+              data-cart="5"
+            >
+              <a class="to_item_page w-full h-[80%] overflow-hidden"
+            data-show="21"  
+
+                ><img
+                  class="rounded-lg duration-200 hover:scale-[1.2] cursor-pointer"
+                  src="img/house_6.jpg"
+                  alt=""
+              /></a>
+              <div
+                class="price_favorit h-[10%] mt-[5px] flex justify-between w-full mx-auto"
+              >
+                <h4>230.000.00</h4>
+                <i
+                  class="fa-solid fa-heart cursor-pointer duration-200 btn_add_cart heart_list"
+                ></i>
+              </div>
+              <div class="bottom h=[28%] w-full">
+                <h5 class="text-[15px] mt-[0]">Apartmet T1 na Ratina</h5>
+                <p class="text-[12px] text-gray-400">Choose as you like</p>
+                <div class="volum flex gap-[10px] justify-between">
+                  <a><i class="fa-solid fa-house"></i> 280 M² </a>
+                  <a> <i class="fa-solid fa-square-parking"></i> 2</a>
+                  <a> <i class="fa-solid fa-person-swimming"></i> 1</a>
+                </div>
+                <div class="location flex justify-between text-[18px]">
+                  <a>Califonia</a>
+                  <a>
+                    <span class="delete_from_cart hidden">Delet</span>
+                    <i
+                      class="fa-solid fa-location-dot duration-200 hover:text-cyan-700 cursor-pointer text-[20px]"
+                    ></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div
+              class="item single_item my_center flex-col h-[300px] p-[5px] border-2 border-gray-300 box-shadow-md duration-[0.5s] hover:-translate-y-1 hover:bg-gray-100 w-[100%]"
+              data-cart="6"
+            >
+              <a class="to_item_page w-full h-[80%] overflow-hidden"
+            data-show="22"  
+
+                ><img
+                  class="rounded-lg duration-200 hover:scale-[1.2] cursor-pointer"
+                  src="img/house_7.jpg"
+                  alt=""
+              /></a>
+              <div
+                class="price_favorit h-[10%] mt-[5px] flex justify-between w-full mx-auto"
+              >
+                <h4>230.000.00</h4>
+                <i
+                  class="fa-solid fa-heart cursor-pointer duration-200 btn_add_cart heart_list"
+                ></i>
+              </div>
+              <div class="bottom h=[28%] w-full">
+                <h5 class="text-[15px] mt-[0]">Apartmet T1 na Ratina</h5>
+                <p class="text-[12px] text-gray-400">Choose as you like</p>
+                <div class="volum flex gap-[10px] justify-between">
+                  <a><i class="fa-solid fa-house"></i> 280 M² </a>
+                  <a> <i class="fa-solid fa-square-parking"></i> 2</a>
+                  <a> <i class="fa-solid fa-person-swimming"></i> 1</a>
+                </div>
+                <div class="location flex justify-between text-[18px]">
+                  <a>Califonia</a>
+                  <a>
+                    <span class="delete_from_cart hidden">Delet</span>
+                    <i
+                      class="fa-solid fa-location-dot duration-200 hover:text-cyan-700 cursor-pointer text-[20px]"
+                    ></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div
+              class="item single_item my_center flex-col h-[300px] p-[5px] border-2 border-gray-300 box-shadow-md duration-[0.5s] hover:-translate-y-1 hover:bg-gray-100 w-[100%]"
+              data-cart="7"
+            >
+              <a class="to_item_page w-full h-[80%] overflow-hidden"
+            data-show="23"  
+
+                ><img
+                  class="rounded-lg duration-200 hover:scale-[1.2] cursor-pointer"
+                  src="img/house_8.jpg"
+                  alt=""
+              /></a>
+              <div
+                class="price_favorit h-[10%] mt-[5px] flex justify-between w-full mx-auto"
+              >
+                <h4>230.000.00</h4>
+                <i
+                  class="fa-solid fa-heart cursor-pointer duration-200 btn_add_cart heart_list"
+                ></i>
+              </div>
+              <div class="bottom h=[28%] w-full">
+                <h5 class="text-[15px] mt-[0]">Apartmet T1 na Ratina</h5>
+                <p class="text-[12px] text-gray-400">Choose as you like</p>
+                <div class="volum flex gap-[10px] justify-between">
+                  <a><i class="fa-solid fa-house"></i> 280 M² </a>
+                  <a> <i class="fa-solid fa-square-parking"></i> 2</a>
+                  <a> <i class="fa-solid fa-person-swimming"></i> 1</a>
+                </div>
+                <div class="location flex justify-between text-[18px]">
+                  <a>Califonia</a>
+                  <a>
+                    <span class="delete_from_cart hidden">Delet</span>
+                    <i
+                      class="fa-solid fa-location-dot duration-200 hover:text-cyan-700 cursor-pointer text-[20px]"
+                    ></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div
+              class="item single_item my_center flex-col h-[300px] p-[5px] border-2 border-gray-300 box-shadow-md duration-[0.5s] hover:-translate-y-1 hover:bg-gray-100 w-[100%]"
+              data-cart="8"
+            >
+              <a class="to_item_page w-full h-[80%] overflow-hidden"
+            data-show="24"  
+
+                ><img
+                  class="rounded-lg duration-200 hover:scale-[1.2] cursor-pointer"
+                  src="img/house_9.jpg"
+                  alt=""
+              /></a>
+              <div
+                class="price_favorit h-[10%] mt-[5px] flex justify-between w-full mx-auto"
+              >
+                <h4>230.000.00</h4>
+                <i
+                  class="fa-solid fa-heart cursor-pointer duration-200 btn_add_cart heart_list"
+                ></i>
+              </div>
+              <div class="bottom h=[28%] w-full">
+                <h5 class="text-[15px] mt-[0]">Apartmet T1 na Ratina</h5>
+                <p class="text-[12px] text-gray-400">Choose as you like</p>
+                <div class="volum flex gap-[10px] justify-between">
+                  <a><i class="fa-solid fa-house"></i> 280 M² </a>
+                  <a> <i class="fa-solid fa-square-parking"></i> 2</a>
+                  <a> <i class="fa-solid fa-person-swimming"></i> 1</a>
+                </div>
+                <div class="location flex justify-between text-[18px]">
+                  <a>Califonia</a>
+                  <a>
+                    <span class="delete_from_cart hidden">Delet</span>
+                    <i
+                      class="fa-solid fa-location-dot duration-200 hover:text-cyan-700 cursor-pointer text-[20px]"
+                    ></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="box_items cata-4 w-full mt-[25px] font-bold mx-auto active"
+          >
+            <div
+              class="item single_item my_center flex-col h-[300px] p-[5px] border-2 border-gray-300 box-shadow-md duration-[0.5s] hover:-translate-y-1 hover:bg-gray-100 w-[100%]"
+              data-cart="1"
+            >
+              <a class="to_item_page w-full h-[80%] overflow-hidden"
+            data-show="25"  
+
+                ><img
+                  class="rounded-lg duration-200 hover:scale-[1.2] cursor-pointer"
+                  src="img/house_4.jpg"
+                  alt=""
+              /></a>
+              <div
+                class="price_favorit h-[10%] mt-[5px] flex justify-between w-full mx-auto"
+              >
+                <h4>230.000.00</h4>
+                <i
+                  class="fa-solid fa-heart cursor-pointer duration-200 btn_add_cart heart_list"
+                ></i>
+              </div>
+              <div class="bottom h=[28%] w-full">
+                <h5 class="text-[15px] mt-[0]">Apartmet T1 na Ratina</h5>
+                <p class="text-[12px] text-gray-400">Choose as you like</p>
+                <div class="volum flex gap-[10px] justify-between">
+                  <a><i class="fa-solid fa-house"></i> 280 M² </a>
+                  <a> <i class="fa-solid fa-square-parking"></i> 2</a>
+                  <a> <i class="fa-solid fa-person-swimming"></i> 1</a>
+                </div>
+                <div class="location flex justify-between text-[18px]">
+                  <a>Califonia</a>
+                  <a>
+                    <span class="delete_from_cart hidden">Delet</span>
+                    <i
+                      class="fa-solid fa-location-dot duration-200 hover:text-cyan-700 cursor-pointer text-[20px]"
+                    ></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div
+              class="item single_item my_center flex-col h-[300px] p-[5px] border-2 border-gray-300 box-shadow-md duration-[0.5s] hover:-translate-y-1 hover:bg-gray-100 w-[100%]"
+              data-cart="2"
+            >
+              <a class="to_item_page w-full h-[80%] overflow-hidden"
+            data-show="26"  
+
+                ><img
+                  class="rounded-lg duration-200 hover:scale-[1.2] cursor-pointer"
+                  src="img/house_2.jpg"
+                  alt=""
+              /></a>
+              <div
+                class="price_favorit h-[10%] mt-[5px] flex justify-between w-full mx-auto"
+              >
+                <h4>230.000.00</h4>
+                <i
+                  class="fa-solid fa-heart cursor-pointer duration-200 btn_add_cart heart_list"
+                ></i>
+              </div>
+              <div class="bottom h=[28%] w-full">
+                <h5 class="text-[15px] mt-[0]">Apartmet T1 na Ratina</h5>
+                <p class="text-[12px] text-gray-400">Choose as you like</p>
+                <div class="volum flex gap-[10px] justify-between">
+                  <a><i class="fa-solid fa-house"></i> 280 M² </a>
+                  <a> <i class="fa-solid fa-square-parking"></i> 2</a>
+                  <a> <i class="fa-solid fa-person-swimming"></i> 1</a>
+                </div>
+                <div class="location flex justify-between text-[18px]">
+                  <a>Califonia</a>
+                  <a>
+                    <span class="delete_from_cart hidden">Delet</span>
+                    <i
+                      class="fa-solid fa-location-dot duration-200 hover:text-cyan-700 cursor-pointer text-[20px]"
+                    ></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div
+              class="item single_item my_center flex-col h-[300px] p-[5px] border-2 border-gray-300 box-shadow-md duration-[0.5s] hover:-translate-y-1 hover:bg-gray-100 w-[100%]"
+              data-cart="3"
+            >
+              <a class="to_item_page w-full h-[80%] overflow-hidden"
+            data-show="27"  
+
+                ><img
+                  class="rounded-lg duration-200 hover:scale-[1.2] cursor-pointer"
+                  src="img/house_5.jpg"
+                  alt=""
+              /></a>
+              <div
+                class="price_favorit h-[10%] mt-[5px] flex justify-between w-full mx-auto"
+              >
+                <h4>230.000.00</h4>
+                <i
+                  class="fa-solid fa-heart cursor-pointer duration-200 btn_add_cart heart_list"
+                ></i>
+              </div>
+              <div class="bottom h=[28%] w-full">
+                <h5 class="text-[15px] mt-[0]">Apartmet T1 na Ratina</h5>
+                <p class="text-[12px] text-gray-400">Choose as you like</p>
+                <div class="volum flex gap-[10px] justify-between">
+                  <a><i class="fa-solid fa-house"></i> 280 M² </a>
+                  <a> <i class="fa-solid fa-square-parking"></i> 2</a>
+                  <a> <i class="fa-solid fa-person-swimming"></i> 1</a>
+                </div>
+                <div class="location flex justify-between text-[18px]">
+                  <a>Califonia</a>
+                  <a>
+                    <span class="delete_from_cart hidden">Delet</span>
+                    <i
+                      class="fa-solid fa-location-dot duration-200 hover:text-cyan-700 cursor-pointer text-[20px]"
+                    ></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div
+              class="item single_item my_center flex-col h-[300px] p-[5px] border-2 border-gray-300 box-shadow-md duration-[0.5s] hover:-translate-y-1 hover:bg-gray-100 w-[100%]"
+              data-cart="4"
+            >
+              <a class="to_item_page w-full h-[80%] overflow-hidden"
+            data-show="28"  
+
+                ><img
+                  class="rounded-lg duration-200 hover:scale-[1.2] cursor-pointer"
+                  src="img/house_1.jpg"
+                  alt=""
+              /></a>
+              <div
+                class="price_favorit h-[10%] mt-[5px] flex justify-between w-full mx-auto"
+              >
+                <h4>230.000.00</h4>
+                <i
+                  class="fa-solid fa-heart cursor-pointer duration-200 btn_add_cart heart_list"
+                ></i>
+              </div>
+              <div class="bottom h=[28%] w-full">
+                <h5 class="text-[15px] mt-[0]">Apartmet T1 na Ratina</h5>
+                <p class="text-[12px] text-gray-400">Choose as you like</p>
+                <div class="volum flex gap-[10px] justify-between">
+                  <a><i class="fa-solid fa-house"></i> 280 M² </a>
+                  <a> <i class="fa-solid fa-square-parking"></i> 2</a>
+                  <a> <i class="fa-solid fa-person-swimming"></i> 1</a>
+                </div>
+                <div class="location flex justify-between text-[18px]">
+                  <a>Califonia</a>
+                  <a>
+                    <span class="delete_from_cart hidden">Delet</span>
+                    <i
+                      class="fa-solid fa-location-dot duration-200 hover:text-cyan-700 cursor-pointer text-[20px]"
+                    ></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div
+              class="item single_item my_center flex-col h-[300px] p-[5px] border-2 border-gray-300 box-shadow-md duration-[0.5s] hover:-translate-y-1 hover:bg-gray-100 w-[100%]"
+              data-cart="5"
+            >
+              <a class="to_item_page w-full h-[80%] overflow-hidden"
+            data-show="29"  
+
+                ><img
+                  class="rounded-lg duration-200 hover:scale-[1.2] cursor-pointer"
+                  src="img/house_6.jpg"
+                  alt=""
+              /></a>
+              <div
+                class="price_favorit h-[10%] mt-[5px] flex justify-between w-full mx-auto"
+              >
+                <h4>230.000.00</h4>
+                <i
+                  class="fa-solid fa-heart cursor-pointer duration-200 btn_add_cart heart_list"
+                ></i>
+              </div>
+              <div class="bottom h=[28%] w-full">
+                <h5 class="text-[15px] mt-[0]">Apartmet T1 na Ratina</h5>
+                <p class="text-[12px] text-gray-400">Choose as you like</p>
+                <div class="volum flex gap-[10px] justify-between">
+                  <a><i class="fa-solid fa-house"></i> 280 M² </a>
+                  <a> <i class="fa-solid fa-square-parking"></i> 2</a>
+                  <a> <i class="fa-solid fa-person-swimming"></i> 1</a>
+                </div>
+                <div class="location flex justify-between text-[18px]">
+                  <a>Califonia</a>
+                  <a>
+                    <span class="delete_from_cart hidden">Delet</span>
+                    <i
+                      class="fa-solid fa-location-dot duration-200 hover:text-cyan-700 cursor-pointer text-[20px]"
+                    ></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div
+              class="item single_item my_center flex-col h-[300px] p-[5px] border-2 border-gray-300 box-shadow-md duration-[0.5s] hover:-translate-y-1 hover:bg-gray-100 w-[100%]"
+              data-cart="6"
+            >
+              <a class="to_item_page w-full h-[80%] overflow-hidden"
+            data-show="30"  
+
+                ><img
+                  class="rounded-lg duration-200 hover:scale-[1.2] cursor-pointer"
+                  src="img/house_7.jpg"
+                  alt=""
+              /></a>
+              <div
+                class="price_favorit h-[10%] mt-[5px] flex justify-between w-full mx-auto"
+              >
+                <h4>230.000.00</h4>
+                <i
+                  class="fa-solid fa-heart cursor-pointer duration-200 btn_add_cart heart_list"
+                ></i>
+              </div>
+              <div class="bottom h=[28%] w-full">
+                <h5 class="text-[15px] mt-[0]">Apartmet T1 na Ratina</h5>
+                <p class="text-[12px] text-gray-400">Choose as you like</p>
+                <div class="volum flex gap-[10px] justify-between">
+                  <a><i class="fa-solid fa-house"></i> 280 M² </a>
+                  <a> <i class="fa-solid fa-square-parking"></i> 2</a>
+                  <a> <i class="fa-solid fa-person-swimming"></i> 1</a>
+                </div>
+                <div class="location flex justify-between text-[18px]">
+                  <a>Califonia</a>
+                  <a>
+                    <span class="delete_from_cart hidden">Delet</span>
+                    <i
+                      class="fa-solid fa-location-dot duration-200 hover:text-cyan-700 cursor-pointer text-[20px]"
+                    ></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div
+              class="item single_item my_center flex-col h-[300px] p-[5px] border-2 border-gray-300 box-shadow-md duration-[0.5s] hover:-translate-y-1 hover:bg-gray-100 w-[100%]"
+              data-cart="7"
+            >
+              <a class="to_item_page w-full h-[80%] overflow-hidden"
+            data-show="31"  
+
+                ><img
+                  class="rounded-lg duration-200 hover:scale-[1.2] cursor-pointer"
+                  src="img/house_8.jpg"
+                  alt=""
+              /></a>
+              <div
+                class="price_favorit h-[10%] mt-[5px] flex justify-between w-full mx-auto"
+              >
+                <h4>230.000.00</h4>
+                <i
+                  class="fa-solid fa-heart cursor-pointer duration-200 btn_add_cart heart_list"
+                ></i>
+              </div>
+              <div class="bottom h=[28%] w-full">
+                <h5 class="text-[15px] mt-[0]">Apartmet T1 na Ratina</h5>
+                <p class="text-[12px] text-gray-400">Choose as you like</p>
+                <div class="volum flex gap-[10px] justify-between">
+                  <a><i class="fa-solid fa-house"></i> 280 M² </a>
+                  <a> <i class="fa-solid fa-square-parking"></i> 2</a>
+                  <a> <i class="fa-solid fa-person-swimming"></i> 1</a>
+                </div>
+                <div class="location flex justify-between text-[18px]">
+                  <a>Califonia</a>
+                  <a>
+                    <span class="delete_from_cart hidden">Delet</span>
+                    <i
+                      class="fa-solid fa-location-dot duration-200 hover:text-cyan-700 cursor-pointer text-[20px]"
+                    ></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div
+              class="item single_item my_center flex-col h-[300px] p-[5px] border-2 border-gray-300 box-shadow-md duration-[0.5s] hover:-translate-y-1 hover:bg-gray-100 w-[100%]"
+              data-cart="8"
+            >
+              <a class="to_item_page w-full h-[80%] overflow-hidden"
+            data-show="32"  
+
+                ><img
+                  class="rounded-lg duration-200 hover:scale-[1.2] cursor-pointer"
+                  src="img/house_9.jpg"
+                  alt=""
+              /></a>
+              <div
+                class="price_favorit h-[10%] mt-[5px] flex justify-between w-full mx-auto"
+              >
+                <h4>230.000.00</h4>
+                <i
+                  class="fa-solid fa-heart cursor-pointer duration-200 btn_add_cart heart_list"
+                ></i>
+              </div>
+              <div class="bottom h=[28%] w-full">
+                <h5 class="text-[15px] mt-[0]">Apartmet T1 na Ratina</h5>
+                <p class="text-[12px] text-gray-400">Choose as you like</p>
+                <div class="volum flex gap-[10px] justify-between">
+                  <a><i class="fa-solid fa-house"></i> 280 M² </a>
+                  <a> <i class="fa-solid fa-square-parking"></i> 2</a>
+                  <a> <i class="fa-solid fa-person-swimming"></i> 1</a>
+                </div>
+                <div class="location flex justify-between text-[18px]">
+                  <a>Califonia</a>
+                  <a>
+                    <span class="delete_from_cart hidden">Delet</span>
+                    <i
+                      class="fa-solid fa-location-dot duration-200 hover:text-cyan-700 cursor-pointer text-[20px]"
+                    ></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- <div
+            class="box_items cata-5 w-full mt-[25px] font-bold mx-auto active"
+            active
+          >
+            <div
+              class="item single_item my_center flex-col h-[300px] p-[5px] border-2 border-gray-300 box-shadow-md duration-[0.5s] hover:-translate-y-1 hover:bg-gray-100 w-[100%]"
+              data-cart="1"
+            >
+              <a class="w-full h-[80%] overflow-hidden"
+                ><img
+                  class="rounded-lg duration-200 hover:scale-[1.2] cursor-pointer"
+                  src="img/house_5.jpg"
+                  alt=""
+              /></a>
+              <div
+                class="price_favorit h-[10%] mt-[5px] flex justify-between w-full mx-auto"
+              >
+                <h4>230.000.00</h4>
+                <i
+                  class="fa-solid fa-heart cursor-pointer duration-200 btn_add_cart heart_list"
+                ></i>
+              </div>
+              <div class="bottom h=[28%] w-full">
+                <h5 class="text-[15px] mt-[0]">Apartmet T1 na Ratina</h5>
+                <p class="text-[12px] text-gray-400">Choose as you like</p>
+                <div class="volum flex gap-[10px] justify-between">
+                  <a><i class="fa-solid fa-house"></i> 280 M² </a>
+                  <a> <i class="fa-solid fa-square-parking"></i> 2</a>
+                  <a> <i class="fa-solid fa-person-swimming"></i> 1</a>
+                </div>
+                <div class="location flex justify-between text-[18px]">
+                  <a>Califonia</a>
+                  <a>
+                    <span class="delete_from_cart hidden">Delet</span>
+                    <i
+                      class="fa-solid fa-location-dot duration-200 hover:text-cyan-700 cursor-pointer text-[20px]"
+                    ></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div
+              class="item single_item my_center flex-col h-[300px] p-[5px] border-2 border-gray-300 box-shadow-md duration-[0.5s] hover:-translate-y-1 hover:bg-gray-100 w-[100%]"
+              data-cart="2"
+            >
+              <a class="w-full h-[80%] overflow-hidden"
+                ><img
+                  class="rounded-lg duration-200 hover:scale-[1.2] cursor-pointer"
+                  src="img/house_2.jpg"
+                  alt=""
+              /></a>
+              <div
+                class="price_favorit h-[10%] mt-[5px] flex justify-between w-full mx-auto"
+              >
+                <h4>230.000.00</h4>
+                <i
+                  class="fa-solid fa-heart cursor-pointer duration-200 btn_add_cart heart_list"
+                ></i>
+              </div>
+              <div class="bottom h=[28%] w-full">
+                <h5 class="text-[15px] mt-[0]">Apartmet T1 na Ratina</h5>
+                <p class="text-[12px] text-gray-400">Choose as you like</p>
+                <div class="volum flex gap-[10px] justify-between">
+                  <a><i class="fa-solid fa-house"></i> 280 M² </a>
+                  <a> <i class="fa-solid fa-square-parking"></i> 2</a>
+                  <a> <i class="fa-solid fa-person-swimming"></i> 1</a>
+                </div>
+                <div class="location flex justify-between text-[18px]">
+                  <a>Califonia</a>
+                  <a>
+                    <span class="delete_from_cart hidden">Delet</span>
+                    <i
+                      class="fa-solid fa-location-dot duration-200 hover:text-cyan-700 cursor-pointer text-[20px]"
+                    ></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div
+              class="item single_item my_center flex-col h-[300px] p-[5px] border-2 border-gray-300 box-shadow-md duration-[0.5s] hover:-translate-y-1 hover:bg-gray-100 w-[100%]"
+              data-cart="3"
+            >
+              <a class="w-full h-[80%] overflow-hidden"
+                ><img
+                  class="rounded-lg duration-200 hover:scale-[1.2] cursor-pointer"
+                  src="img/house_5.jpg"
+                  alt=""
+              /></a>
+              <div
+                class="price_favorit h-[10%] mt-[5px] flex justify-between w-full mx-auto"
+              >
+                <h4>230.000.00</h4>
+                <i
+                  class="fa-solid fa-heart cursor-pointer duration-200 btn_add_cart heart_list"
+                ></i>
+              </div>
+              <div class="bottom h=[28%] w-full">
+                <h5 class="text-[15px] mt-[0]">Apartmet T1 na Ratina</h5>
+                <p class="text-[12px] text-gray-400">Choose as you like</p>
+                <div class="volum flex gap-[10px] justify-between">
+                  <a><i class="fa-solid fa-house"></i> 280 M² </a>
+                  <a> <i class="fa-solid fa-square-parking"></i> 2</a>
+                  <a> <i class="fa-solid fa-person-swimming"></i> 1</a>
+                </div>
+                <div class="location flex justify-between text-[18px]">
+                  <a>Califonia</a>
+                  <a>
+                    <span class="delete_from_cart hidden">Delet</span>
+                    <i
+                      class="fa-solid fa-location-dot duration-200 hover:text-cyan-700 cursor-pointer text-[20px]"
+                    ></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div
+              class="item single_item my_center flex-col h-[300px] p-[5px] border-2 border-gray-300 box-shadow-md duration-[0.5s] hover:-translate-y-1 hover:bg-gray-100 w-[100%]"
+              data-cart="4"
+            >
+              <a class="w-full h-[80%] overflow-hidden"
+                ><img
+                  class="rounded-lg duration-200 hover:scale-[1.2] cursor-pointer"
+                  src="img/house_1.jpg"
+                  alt=""
+              /></a>
+              <div
+                class="price_favorit h-[10%] mt-[5px] flex justify-between w-full mx-auto"
+              >
+                <h4>230.000.00</h4>
+                <i
+                  class="fa-solid fa-heart cursor-pointer duration-200 btn_add_cart heart_list"
+                ></i>
+              </div>
+              <div class="bottom h=[28%] w-full">
+                <h5 class="text-[15px] mt-[0]">Apartmet T1 na Ratina</h5>
+                <p class="text-[12px] text-gray-400">Choose as you like</p>
+                <div class="volum flex gap-[10px] justify-between">
+                  <a><i class="fa-solid fa-house"></i> 280 M² </a>
+                  <a> <i class="fa-solid fa-square-parking"></i> 2</a>
+                  <a> <i class="fa-solid fa-person-swimming"></i> 1</a>
+                </div>
+                <div class="location flex justify-between text-[18px]">
+                  <a>Califonia</a>
+                  <a>
+                    <span class="delete_from_cart hidden">Delet</span>
+                    <i
+                      class="fa-solid fa-location-dot duration-200 hover:text-cyan-700 cursor-pointer text-[20px]"
+                    ></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div
+              class="item single_item my_center flex-col h-[300px] p-[5px] border-2 border-gray-300 box-shadow-md duration-[0.5s] hover:-translate-y-1 hover:bg-gray-100 w-[100%]"
+              data-cart="5"
+            >
+              <a class="w-full h-[80%] overflow-hidden"
+                ><img
+                  class="rounded-lg duration-200 hover:scale-[1.2] cursor-pointer"
+                  src="img/house_6.jpg"
+                  alt=""
+              /></a>
+              <div
+                class="price_favorit h-[10%] mt-[5px] flex justify-between w-full mx-auto"
+              >
+                <h4>230.000.00</h4>
+                <i
+                  class="fa-solid fa-heart cursor-pointer duration-200 btn_add_cart heart_list"
+                ></i>
+              </div>
+              <div class="bottom h=[28%] w-full">
+                <h5 class="text-[15px] mt-[0]">Apartmet T1 na Ratina</h5>
+                <p class="text-[12px] text-gray-400">Choose as you like</p>
+                <div class="volum flex gap-[10px] justify-between">
+                  <a><i class="fa-solid fa-house"></i> 280 M² </a>
+                  <a> <i class="fa-solid fa-square-parking"></i> 2</a>
+                  <a> <i class="fa-solid fa-person-swimming"></i> 1</a>
+                </div>
+                <div class="location flex justify-between text-[18px]">
+                  <a>Califonia</a>
+                  <a>
+                    <span class="delete_from_cart hidden">Delet</span>
+                    <i
+                      class="fa-solid fa-location-dot duration-200 hover:text-cyan-700 cursor-pointer text-[20px]"
+                    ></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div
+              class="item single_item my_center flex-col h-[300px] p-[5px] border-2 border-gray-300 box-shadow-md duration-[0.5s] hover:-translate-y-1 hover:bg-gray-100 w-[100%]"
+              data-cart="6"
+            >
+              <a class="w-full h-[80%] overflow-hidden"
+                ><img
+                  class="rounded-lg duration-200 hover:scale-[1.2] cursor-pointer"
+                  src="img/house_7.jpg"
+                  alt=""
+              /></a>
+              <div
+                class="price_favorit h-[10%] mt-[5px] flex justify-between w-full mx-auto"
+              >
+                <h4>230.000.00</h4>
+                <i
+                  class="fa-solid fa-heart cursor-pointer duration-200 btn_add_cart heart_list"
+                ></i>
+              </div>
+              <div class="bottom h=[28%] w-full">
+                <h5 class="text-[15px] mt-[0]">Apartmet T1 na Ratina</h5>
+                <p class="text-[12px] text-gray-400">Choose as you like</p>
+                <div class="volum flex gap-[10px] justify-between">
+                  <a><i class="fa-solid fa-house"></i> 280 M² </a>
+                  <a> <i class="fa-solid fa-square-parking"></i> 2</a>
+                  <a> <i class="fa-solid fa-person-swimming"></i> 1</a>
+                </div>
+                <div class="location flex justify-between text-[18px]">
+                  <a>Califonia</a>
+                  <a>
+                    <span class="delete_from_cart hidden">Delet</span>
+                    <i
+                      class="fa-solid fa-location-dot duration-200 hover:text-cyan-700 cursor-pointer text-[20px]"
+                    ></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div
+              class="item single_item my_center flex-col h-[300px] p-[5px] border-2 border-gray-300 box-shadow-md duration-[0.5s] hover:-translate-y-1 hover:bg-gray-100 w-[100%]"
+              data-cart="7"
+            >
+              <a class="w-full h-[80%] overflow-hidden"
+                ><img
+                  class="rounded-lg duration-200 hover:scale-[1.2] cursor-pointer"
+                  src="img/house_8.jpg"
+                  alt=""
+              /></a>
+              <div
+                class="price_favorit h-[10%] mt-[5px] flex justify-between w-full mx-auto"
+              >
+                <h4>230.000.00</h4>
+                <i
+                  class="fa-solid fa-heart cursor-pointer duration-200 btn_add_cart heart_list"
+                ></i>
+              </div>
+              <div class="bottom h=[28%] w-full">
+                <h5 class="text-[15px] mt-[0]">Apartmet T1 na Ratina</h5>
+                <p class="text-[12px] text-gray-400">Choose as you like</p>
+                <div class="volum flex gap-[10px] justify-between">
+                  <a><i class="fa-solid fa-house"></i> 280 M² </a>
+                  <a> <i class="fa-solid fa-square-parking"></i> 2</a>
+                  <a> <i class="fa-solid fa-person-swimming"></i> 1</a>
+                </div>
+                <div class="location flex justify-between text-[18px]">
+                  <a>Califonia</a>
+                  <a>
+                    <span class="delete_from_cart hidden">Delet</span>
+                    <i
+                      class="fa-solid fa-location-dot duration-200 hover:text-cyan-700 cursor-pointer text-[20px]"
+                    ></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div
+              class="item single_item my_center flex-col h-[300px] p-[5px] border-2 border-gray-300 box-shadow-md duration-[0.5s] hover:-translate-y-1 hover:bg-gray-100 w-[100%]"
+              data-cart="8"
+            >
+              <a class="w-full h-[80%] overflow-hidden"
+                ><img
+                  class="rounded-lg duration-200 hover:scale-[1.2] cursor-pointer"
+                  src="img/house_9.jpg"
+                  alt=""
+              /></a>
+              <div
+                class="price_favorit h-[10%] mt-[5px] flex justify-between w-full mx-auto"
+              >
+                <h4>230.000.00</h4>
+                <i
+                  class="fa-solid fa-heart cursor-pointer duration-200 btn_add_cart heart_list"
+                ></i>
+              </div>
+              <div class="bottom h=[28%] w-full">
+                <h5 class="text-[15px] mt-[0]">Apartmet T1 na Ratina</h5>
+                <p class="text-[12px] text-gray-400">Choose as you like</p>
+                <div class="volum flex gap-[10px] justify-between">
+                  <a><i class="fa-solid fa-house"></i> 280 M² </a>
+                  <a> <i class="fa-solid fa-square-parking"></i> 2</a>
+                  <a> <i class="fa-solid fa-person-swimming"></i> 1</a>
+                </div>
+                <div class="location flex justify-between text-[18px]">
+                  <a>Califonia</a>
+                  <a>
+                    <span class="delete_from_cart hidden">Delet</span>
+                    <i
+                      class="fa-solid fa-location-dot duration-200 hover:text-cyan-700 cursor-pointer text-[20px]"
+                    ></i
+                  ></a>
+                </div>
+              </div>
+            </div>
+          </div> -->
+          </div>
+      </div>
+      <!----------[ End Listing ]------------>
+      <!----------[Start Installment Section]------------>
+      <div
+        class="installment_container w-full h-[80px] my-[20px] relative flex overflow-hidden max-[375px]:my-[5px] max-[375px]:h-[30px] max-[675px]:h-[50px] max-[675px]:my-[8px]  "
+      >
+        <div
+          class="installment_sec flex gap-[30px] p-[10px] w-full my_center relative max-[375px]:gap-[5px] max-[375px]:p-[0px]  max-[675px]:p-[0]  max-[675px]:gap-[12px]  "
+        >
+          <a class="w-[12%] h-[95%]"
+            ><img
+              src="img/installment_1.jpg"
+              class="cursor-pointer hover:border-2 border-gray-300"
+              alt=""
+          /></a>
+          <a class="w-[12%] h-[95%]"
+            ><img
+              src="img/installment_2.jpg"
+              class="cursor-pointer hover:border-2 border-gray-300"
+              alt=""
+          /></a>
+          <a class="w-[12%] h-[95%]"
+            ><img
+              src="img/installment_3.png"
+              class="cursor-pointer hover:border-2 border-gray-300"
+              alt=""
+          /></a>
+          <a class="w-[15%] h-[95%]"
+            ><img
+              src="img/installment_4.png"
+              class="cursor-pointer hover:border-2 border-gray-300"
+              alt=""
+          /></a>
+          <a class="w-[15%] h-[95%]"
+            ><img
+              src="img/installment_5.png"
+              class="cursor-pointer hover:border-2 border-gray-300"
+              alt=""
+          /></a>
+          <a class="w-[15%] h-[95%]"
+            ><img
+              src="img/installment_6.jpeg"
+              class="cursor-pointer hover:border-2 border-gray-300"
+              alt=""
+          /></a>
+          <a class="w-[15%] h-[95%]"
+            ><img
+              src="img/installment_7.png"
+              class="cursor-pointer hover:border-2 border-gray-300"
+              alt=""
+          /></a>
+          <a class="w-[15%] h-[95%]"
+            ><img
+              src="img/installment_8.png"
+              class="cursor-pointer hover:border-2 border-gray-300"
+              alt=""
+          /></a>
+          <a class="w-[15%] h-[95%]"
+            ><img
+              src="img/installment_9.jpeg"
+              class="cursor-pointer hover:border-2 border-gray-300"
+              alt=""
+          /></a>
+        </div>
+      </div>
+      <!----------[ End Installment Section]------------>
+      <!----------[Start Limit Swiper Offer ]------------>
+      <div class="limit_offer my-[20px] w-full ">
+        <div
+          class="hint w-full p-[10px] mx-auto text-center max-w-[500px] my-[15px]"
+        >
+        <h3 class="text-[35px]  border-2 mb-[10px] rounded-lg text-cyan-800 max-[375px]:text-[18px] max-[675px]:text-[22px]  " >Hot Offers</h3>
+          <p class="  text-cyan-800 max-[375px]:text-[8px] max-[675px]:text-[10px]">
+            Own your dream home today with flexible payment plans, exclusive
+          </p>
+        </div>
+        <div class="content_limit w-4/5 mx-auto flex justify-evenly  max-[375px]:flex-col   align-center gap-[20px] p-[20px] max-[675px]:w-[90%] max-[675px]:p-[0] max-[675px]:h-[450px] max-[975px]:w-full max-[975px]:p-[5px]">
+          
+        <div
+          class="swiper_container w-3/5 text-center text-[50px] h-[600px]  my-[20px] max-[375px]:h-[300px] max-[675px]:h-[400px] max-[975px]:my-[5px] "
+        >
+          <div class="swiper mySwiper">
+            <div class="swiper-wrapper cursor-pointer">
+              <div class="swiper-slide">
+                <a><img src="img/house_1.jpg" alt="" /></a>
+              </div>
+              <div class="swiper-slide">
+                <a><img src="img/house_2.jpg" alt="" /></a>
+              </div>
+              <div class="swiper-slide">
+                <a><img src="img/house_3.jpg" alt="" /></a>
+              </div>
+              <div class="swiper-slide">
+                <a><img src="img/house_4.jpg" alt="" /></a>
+              </div>
+              <div class="swiper-slide">
+                <a><img src="img/house_5.jpg" alt="" /></a>
+              </div>
+              <div class="swiper-slide">
+                <a><img src="img/house_6.jpg" alt="" /></a>
+              </div>
+              <div class="swiper-slide">
+                <a><img src="img/house_7.jpg" alt="" /></a>
+              </div>
+              <div class="swiper-slide">
+                <a><img src="img/house_8.jpg" alt="" /></a>
+              </div>
+              <div class="swiper-slide">
+                <a><img src="img/house_9.jpg" alt="" /></a>
+              </div>
+            </div>
+            <div class="swiper-pagination"></div>
+          </div>
+        </div>
+        <div class="text_limit text-cyan-800 w-full bg-gray-100 flex  flex-col p-[20px] text-center max-[675px]:p-[2px] max-[675px]:justify-center"> 
+          <h2 class="text-[26px] font-bold border-2 rounded-lg mb-[50px] mt-[20px] max-[375px]:text-[12px] max-[375px]:my-[15px] max-[675px]:text-[15px] max-[675px]:m-[10px] ">Exclusive 20% Discount </h2>
+          <p class="text-[15px] mb-[20px] max-[375px]:text-[6px] max-[675px]:text-[10px] ">Don’t miss this limited-time offer! Own a modern and spacious home with all the amenities you need — n
+            ow with an exclusive 20% discount</p>
+            <h4 class="font-bold mb-[30px] border-b-2 pb-[20px] max-[375px]:text-[8px] max-[675px]:text-[10px] max-[675px]:p-[10px] max-[675px]:m-[10px]  ">Contac Us : +1 (202) 525-5140</h4>
+            <h4 class="font-bold text-[22px] border-2 mb-[10px] max-[375px]:text-[12px] max-[675px]:text-[15px] "> Features</h4>
+          <div class="feature">
+            <div class="price flex w-[80%] mx-auto justify-between max-[375px]:text-[8px] max-[675px]:text-[8px]">
+              <h4 >188,500,00 $</h4>
+              <h4>50% Deposit</h4>
+            </div>
+              <div class="House_details">
+
+              <div class="area flex justify-evenly mt-[10px] max-[375px]:text-[8px] max-[675px]:text-[8px] ">
+                <h4><i class="fa-solid fa-bed"></i> 4 Bedroom</h4>
+                <h4><i class="fa-solid fa-bath"></i> 2 Bathroom</h4>
+                <h4><i class="fa-solid fa-ruler-combined"></i> 1872 Sqft</h4>
+              </div>
+              <p
+                class="mt-[12px] text-[14px] text-center w-full my-[10px] max-[375px]:text-[6px]  max-[675px]:text-[10px]"
+              >
+                Built 7 years ago, this house has had 5 previous owners . The
+                wood quality remains at approximately 70% , ensuring solid
+                structure and durability
+              </p>
+
+         
+              <h4
+                class="w-full mt-[15px] bg-gray-300 text-center  rounded-lg mt-[10px] duration-200 hover:bg-gray-800 cursor-pointer hover:text-white"
+              >
+              </h4>
+            </div>
+          </div>   
+        <h5 class="btn_exclusive border-2 mt-[10px] p-[5px] hover:scale-110 w-[30%] mx-auto duration-200 hover:bg-gray-500 cursor-pointer hover:text-white font-bold max-[375px]:text-[8px]  w-[30%] max-[675px]:text-[10px] max-[675px]:w-[60%]">More Details</h5>
+        </div>
+         </div>
+      </div>
+      <!----------[end Limit Swiper Offer ]------------>
+   <!----------[Start Installment Section]------------>
+      <div
+        class="installment_container w-full h-[80px] my-[20px] relative flex overflow-hidden max-[375px]:my-[5px] max-[375px]:h-[30px] max-[675px]:h-[50px] max-[675px]:my-[8px]  "
+      >
+        <div
+          class="installment_sec flex gap-[30px] p-[10px] w-full my_center relative max-[375px]:gap-[5px] max-[375px]:p-[0px]  max-[675px]:p-[0]  max-[675px]:gap-[12px]  "
+        >
+          <a class="w-[12%] h-[95%]"
+            ><img
+              src="img/installment_1.jpg"
+              class="cursor-pointer hover:border-2 border-gray-300"
+              alt=""
+          /></a>
+          <a class="w-[12%] h-[95%]"
+            ><img
+              src="img/installment_2.jpg"
+              class="cursor-pointer hover:border-2 border-gray-300"
+              alt=""
+          /></a>
+          <a class="w-[12%] h-[95%]"
+            ><img
+              src="img/installment_3.png"
+              class="cursor-pointer hover:border-2 border-gray-300"
+              alt=""
+          /></a>
+          <a class="w-[15%] h-[95%]"
+            ><img
+              src="img/installment_4.png"
+              class="cursor-pointer hover:border-2 border-gray-300"
+              alt=""
+          /></a>
+          <a class="w-[15%] h-[95%]"
+            ><img
+              src="img/installment_5.png"
+              class="cursor-pointer hover:border-2 border-gray-300"
+              alt=""
+          /></a>
+          <a class="w-[15%] h-[95%]"
+            ><img
+              src="img/installment_6.jpeg"
+              class="cursor-pointer hover:border-2 border-gray-300"
+              alt=""
+          /></a>
+          <a class="w-[15%] h-[95%]"
+            ><img
+              src="img/installment_7.png"
+              class="cursor-pointer hover:border-2 border-gray-300"
+              alt=""
+          /></a>
+          <a class="w-[15%] h-[95%]"
+            ><img
+              src="img/installment_8.png"
+              class="cursor-pointer hover:border-2 border-gray-300"
+              alt=""
+          /></a>
+          <a class="w-[15%] h-[95%]"
+            ><img
+              src="img/installment_9.jpeg"
+              class="cursor-pointer hover:border-2 border-gray-300"
+              alt=""
+          /></a>
+        </div>
+      </div>
+      <!----------[ End Installment Section]------------>
+      <!----------[ Start Banner  Section]------------>
+<div class="banner_sec w-full text-center bg-gray-100 pt-[20px] ">
+  <div class="title w-full text-center">
+    <h4 class="w-[50%] font-bold border-2 text-center mx-auto text-[30px] text-cyan-700 max-[375px]:text-[15px] max-[675px]:text-[18px] ">Smart Investment</h4>
+    <p class=" my-[20px]  max-w-[500px] mx-auto  text-cyan-800 max-[375px]:text-[8px] max-[375px]:max-w-[250px]  max-[675px]:text-[10px]">We provide reliable property choices designed for investors aiming to achieve safe long-term financial growth.</p>
+  </div>
+
+  <div class="banner_content w-4/5 rounded-lg mb-[50px] mx-auto h-[240px] relative">
+    <a><img src="img/house_1.jpg" alt=""></a>
+    <span class=" absolute top-0 left-0 w-full h-full bg-black/50 my_center text-gray-200 "><span class="btn_More_Unit_Details p-[10px] border-2 duration-200 hover:scale-110 cursor-pointer rounded-lg font-bold max-[375px]:text-[8px]   max-[675px]:text-[10px]">More Unit Details</span></span>
+  </div>
+</div>
+      <!----------[ End Banner  Section]------------>
+      <!----------[ Start Section big img]------------>
+      <div class="big_img w-full h-[800px] relative p-[50px ] flex  max-[375px]:h-[500px]  max-[675px]:h-[600px] max-[675px]:h-[600px]    ">
+        <a class="absolute w-full h-[800px] left-0 top-0 p-[50px] max-[375px]:h-[500px] max-[675px]:h-[600px] "
+          ><img class="rounded-lg" src="img/house_8.jpg" alt=""
+        /></a>
+        <div
+          class="content_Left relative w-1/5 h-[520px] my_center text-center left-[10%] top-[20%] flex-col justify-evenly gap-[10px] text-white max-[375px]:left-[18%] max-[375px]:top-[15%] max-[375px]:h-[300px]  max-[675px]:left-[15%] max-[675px]:h-[400px] "
+        >
+          <div
+            class="name border-2  border-solid h-[180px] my_center flex-col gap-[20px] p-[10px] w-[90%]  max-[375px]:text-[8px]  max-[375px]:h-[120px]  "
+          >
+            <h3 class="text-[25px] max-[375px]:text-[10px] max-[375px]:text-[10px]  max-[675px]:text-[15px] ">La Mirada </h3>
+            <p class="text-[12px] w-[80%] max-[375px]:text-[5px]  max-[675px]:text-[6px] ">
+              Luxury living community offering comfort, elegance, and style
+            </p>
+          </div>
+          <div
+            class="location w-[90%] border-2 border-gray-800 border-[2px] overflow-hidden z-[1]"
+          >
+            <a class="w-[90%] mt-[0px] h-[250px]" href="http://127.0.0.1:5501/single_item.html?item=19" target="_blank"
+              ><img
+                class="hover:scale-[1.8] duration-[0.6s] z-[2]"
+                src="img/location_project.PNG"
+                alt=""
+            /></a>
+          </div>
+        </div>
+        <div
+          class="content_right relative w-[30%]  border-2 border-solid  -right-[38%] h-[600px] top-[13%] p-[10px] flex flex-col gap-[10px] text-white text-cente max-[375px]:h-[350px] max-[375px]:-right-[35%]   max-[675px]:h-[450px]"
+        >
+          <h2 class="mt-[30px] text-[25px] max-[375px]:text-[10px] max-[375px]:mt-[5px]   max-[675px]:text-[15px] max-[675px]:mt-[6px]">Most Luxurious Homes</h2>
+          <p class="mb-[20px] max-[375px]:text-[6px]  max-[675px]:text-[10px] ">
+            La Mirada offers the most luxurious homes with elegance, comfort, and style
+          </p>
+          <div class="live_location flex flex-col gap-[10px]">
+            <a
+              class="h-[120px] w-3/5 mx-auto rounded-lg border-2 duration-200 overflow-hidden max-[375px]:w-4/5 max-[375px]:h-[60px]   max-[675px]:h-[80px]" 
+              ><img 
+                class="img_most_luxurious hover:scale-[1.5] duration-[0.6s] cursor-pointer" 
+                src="img/house_1.jpg"
+                alt=""
+            /></a>
+            <a
+              class="h-[120px] w-3/5 mx-auto rounded-lg border-2 border-gray-300 duration-200 overflow-hidden max-[375px]:w-4/5 max-[375px]:h-[60px]   max-[675px]:h-[80px]"
+              ><img 
+              class="img_most_luxurious hover:scale-[1.5] duration-[0.6s] cursor-pointer"
+                src="img/house_6.jpg"
+                alt=""
+            /></a>
+            <a
+              class="h-[120px] w-3/5 mx-auto rounded-lg border-2 border-gray-300 duration-200 overflow-hidden max-[375px]:w-4/5 max-[375px]:h-[60px]  max-[675px]:h-[80px] "
+              ><img 
+     
+              class="img_most_luxurious hover:scale-[1.5] duration-[0.6s] cursor-pointer"
+                src="img/house_8.jpg"
+                alt=""
+            /></a>
+          </div>
+        </div>
+      </div>
+      <!----------[ End Section big img]------------>
+      <!----------[ Start Fotter]------------>
+      <div
+        class="footer_container bg-black text-white w-full relative flex flex-col p-[20px]"
+      >
+        <div
+          class="top_content mt-[30px] mb-[50px] flex justify-evenly w-full items-center max-[375px]:my-[15px] max-[675px]:my-[20px]   "
+        >
+          <div class="box_1 w-[20%] h-[40px] ">
+            <a class="w-3/5 h-[20px]"
+              ><img class="w-[20px]" src="img/logo.jpeg" alt=""
+            /></a>
+            <p class="text-[12px] text-gray-400 text-center mt-[10px] max-[375px]:text-[5px] max-[675px]:text-[8px] ">
+             Our compuniy is your House
+            </p>
+          </div>
+          <div
+            class="box_2 text-[12px] mt-[5px] flex flex-col gap-[5px] text-gray-300  max-[375px]:text-[6px]  max-[675px]:text-[8px] "
+          >
+            <h3>Company</h3>
+            <h3>About Us</h3>
+            <h3>Careers</h3>
+            <h3>Our Projects/h3>
+            <h3>News</h3>
+          </div>
+          <div
+            class="box_2 text-[12px] mt-[5px] flex flex-col gap-[5px] text-gray-300  max-[375px]:text-[6px]  max-[675px]:text-[8px] "
+          >
+            <h3>Support</h3>
+            <h3>Stay Connected</h3>
+            <h3>Contact Us</h3>
+            <h3>Follow Us</h3>
+            <h3>Privacy Policy</h3>
+          </div>
+          <div 
+            class="box_2 text-[12px] mt-[5px] flex flex-col gap-[5px] text-gray-300  max-[375px]:text-[6px] max-[675px]:text-[8px]  "
+          >
+            <h3>Services</h3>
+            <h3>Buy Property</h3>
+            <h3>Rent Property</h3>
+            <h3>Property Managemen</h3>
+            <h3>Consultation</h3>
+          </div>
+          <div
+            class="box_2 text-[12px] mt-[5px] flex flex-col gap-[5px] text-gray-300 max-[375px]:text-[6px]  max-[675px]:text-[8px]"
+          >
+            <h3>Legal</h3>
+            <h3>Privacy Policy</h3>
+            <h3>Terms of Service</h3>
+            <h3>Cookie Polic</h3>
+            <h3>Privacy Policy</h3>
+          </div>
+        </div>
+        <div
+          class="bottom_content w-4/5 p-[20px] flex flex-col justify-between items-center border-t-2 border-white mx-auto gap-[15px] pt-[80px] max-[375px]:pt-[10px] max-[375px]:w-full"
+        >
+          <p class="text-[12px] max-w-[350px] text-center max-[375px]:text-[8px] ">
+if you want to call us , use this defferant ways
+          </p>
+          <div class="media text-[35px] flex gap-[30px] max-[375px]:text-[15px] max-[375px]:gap-[5px] max-[675px]:text-[22px] max-[675px]:gap-[5px] ">
+            <a><i class="fa-brands fa-facebook"></i></a>
+            <a><i class="fa-brands fa-instagram"></i></a>
+            <a><i class="fa-brands fa-whatsapp"></i></a>
+            <a><i class="fa-solid fa-location-dot"></i></a>
+            <a><i class="fa-solid fa-phone"></i></a>
+          </div>
+          <h5 class="max-[375px]:text-[8px]  max-[675px]:text-[12px]">@Copyright All right reservied</h5>
+        </div>
+      </div>
+      <!----------[ End Fotter]------------>
+    </div>
+    <!----------[ End Main Page ]------------>
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- ----[  Main Js file] ---- -->
+    <script src="js/Main.js"></script>
+
+  </body>
+</html>

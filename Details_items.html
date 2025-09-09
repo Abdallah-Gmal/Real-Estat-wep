@@ -1,0 +1,1034 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Details Item</title>
+    <!-- ----[  main Icon ] ---- -->
+    <link rel="icon" href="img/icon.webp" type="image/webp" />
+    <!-- ----[  main Css  file] ---- -->
+    <link rel="stylesheet" href="css/main.css" />
+    <!-- ----[  Tailwind link] ---- -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Swiper CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+      <!-- for font awsome  -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+  </head>
+  <body>
+    <!----------[ Start Animatiol Loadc ]------------>
+
+    <div id="loader" class="fixed top-0 left-0 w-full h-full bg-white flex items-center justify-center z-50">
+  <div class="animate-spin rounded-full h-20 w-20 border-t-4 border-blue-500"></div>
+</div>
+    <!----------[ End Main Page ]------------>
+
+    <!----------[ Start Main Page ]------------>
+    <div
+      class="main_page  max-w-[1400px] mx-auto pt-[0px] relative flex flex-col items-center gap-[20px] bg-white"
+    >
+      <!----------[ Start Nav ]------------>
+      <div
+        class="nav z-[2] fixed w-[100%] mx-auto flex h-[55px] max-w-[1400px] justify-center gap-[20px] align-center bg-gray-900/100 text-[14px] max-[375px]:gap-[5px]  max-[975px]:text-[8px] max-[975px]:gap-[5px] "
+        style="box-shadow: 0 4px 6px rgba(42, 41, 41, 0.573)"
+      >
+        <div class="house_view flex w-[40%] px-[20px] max-[375px]:w-[80%]  max-[375px]:text-[10px] max-[975px]:w-[70%]">
+          <ul class="flex text-white gap-[5px]  w-full  justify-between  my_center">
+            <li class="cursor-pointer duration-200 hover:scale-110 hover:text-teal-500 hover:border-2 px-[5px] py-[2px] rounded-lg nav_links_details Inside_nav" data-num="1"><a>InSide</a></li>
+            <li class="cursor-pointer duration-200 hover:scale-110 hover:text-teal-500 hover:border-2 px-[5px] py-[2px] rounded-lg nav_links_details Outside_nav " data-num="2"><a>Outside</a></li>
+            <li class="cursor-pointer duration-200 hover:scale-110 hover:text-teal-500 hover:border-2 px-[5px] py-[2px] rounded-lg nav_links_details Rooms_nav" data-num="3"><a>Rooms</a></li>
+            <li class="cursor-pointer duration-200 hover:scale-110 hover:text-teal-500 hover:border-2 px-[5px] py-[2px] rounded-lg nav_links_details Bathroom_nav" data-num="4"><a>Bathroom</a></li>
+            <li class="cursor-pointer duration-200 hover:scale-110 hover:text-teal-500 hover:border-2 px-[5px] py-[2px] rounded-lg nav_links_details Park_nav" data-num="5"><a>Park</a></li>
+            <li class="cursor-pointer duration-200 hover:scale-110 hover:text-teal-500 hover:border-2 px-[5px] py-[2px] rounded-lg nav_links_details View_nav" data-num="6"><a>View</a></li>
+          </ul>
+        </div>
+        <div
+          class="login my_center border-2 overflow-hidden text-white text-[15px] gap-[12px] bg-gray-600 w-[12%] h-[35px] my-auto rounded-lg  max-[375px]:text-[6px]  max-[375px]:w-[30%]  max-[375px]:h-[25px]  max-[375px]:gap-[0]  max-[975px]:text-[8px] max-[975px]:gap-[2px] max-[975px]:h-[30px] max-[975px]:w-[40%]"
+        >
+          <div
+            class="logIn w-[50%] my_center hover:scale-110 duration-200 cursor-pointer hover:text-teal-500  max-[375px]:w-[100%] "
+          >
+            <a>Loge In</a>
+          </div>
+          <div
+            class="signUp bg-gray-900 w-[50%] my_center h-full rounded-lg hover:scale-110 duration-200 hover:text-teal-500 cursor-pointer  max-[375px]:w-[90%]"
+          >
+            Sign Up
+          </div>
+        </div>
+      </div>
+
+      <!----------[ End Nav ]------------>
+      <!----------[Start full Details Items ]------------>
+<div class="all_items ">
+<div class="details_items_container hidden item_value_1   pt-[55px]" data-value="1">
+   <div class="one_items Outside  hidden w-[98.9vw] h-[91vh] flex  justify-between max-w-[1400px] bg-gray-900  justify-between  p-[20px]  max-[375px]:h-[40%] max-[975px]:h-[60%]" data-num="1" >
+<div class="left_content  h-[100%] w-[80%]  max-[375px]:w-[80%]  max-[375px]:h-[50%]  ">
+  <a class="max-[975px]:h-[120px]"><img class="big_img_details rounded-lg"  src="img/house_1.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]  align-center gap-[8px] max-[375px]:gap-[5px] ">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2  max-[375px]:h-[40px] "><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2  max-[375px]:h-[40px] "><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2  max-[375px]:h-[40px] "><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2  max-[375px]:h-[40px] "><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items Outside hidden  w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="2">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_2.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items Rooms hidden w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="3">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_3.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items Bathroom hidden w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="4">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_4.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items Park hidden w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="5">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_5.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items View hidden  w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="6">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_6.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+</div>
+<div class="details_items_container hidden item_value_1   pt-[55px]" data-value="2">
+   <div class="one_items Outside  hidden w-[98.9vw] h-[91vh] flex  justify-between max-w-[1400px] bg-gray-900  justify-between  p-[20px]  max-[375px]:h-[40%] max-[975px]:h-[60%]" data-num="1" >
+<div class="left_content  h-[100%] w-[80%]  max-[375px]:w-[80%]  max-[375px]:h-[50%]  ">
+  <a class="max-[975px]:h-[120px]"><img class="big_img_details rounded-lg"  src="img/house_1.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]  align-center gap-[8px] max-[375px]:gap-[5px] ">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2  max-[375px]:h-[40px] "><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2  max-[375px]:h-[40px] "><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2  max-[375px]:h-[40px] "><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2  max-[375px]:h-[40px] "><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items Outside hidden  w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="2">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_2.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items Rooms hidden w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="3">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_3.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items Bathroom hidden w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="4">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_4.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items Park hidden w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="5">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_5.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items View hidden  w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="6">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_6.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+</div>
+<div class="details_items_container hidden item_value_1   pt-[55px]" data-value="3">
+   <div class="one_items Outside  hidden w-[98.9vw] h-[91vh] flex  justify-between max-w-[1400px] bg-gray-900  justify-between  p-[20px]  max-[375px]:h-[40%] max-[975px]:h-[60%]" data-num="1" >
+<div class="left_content  h-[100%] w-[80%]  max-[375px]:w-[80%]  max-[375px]:h-[50%]  ">
+  <a class="max-[975px]:h-[120px]"><img class="big_img_details rounded-lg"  src="img/house_1.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]  align-center gap-[8px] max-[375px]:gap-[5px] ">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2  max-[375px]:h-[40px] "><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2  max-[375px]:h-[40px] "><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2  max-[375px]:h-[40px] "><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2  max-[375px]:h-[40px] "><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items Outside hidden  w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="2">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_2.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items Rooms hidden w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="3">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_3.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items Bathroom hidden w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="4">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_4.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items Park hidden w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="5">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_5.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items View hidden  w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="6">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_6.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+</div>
+<div class="details_items_container hidden item_value_1   pt-[55px]" data-value="4">
+   <div class="one_items Outside  hidden w-[98.9vw] h-[91vh] flex  justify-between max-w-[1400px] bg-gray-900  justify-between  p-[20px]  max-[375px]:h-[40%] max-[975px]:h-[60%]" data-num="1" >
+<div class="left_content  h-[100%] w-[80%]  max-[375px]:w-[80%]  max-[375px]:h-[50%]  ">
+  <a class="max-[975px]:h-[120px]"><img class="big_img_details rounded-lg"  src="img/house_1.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]  align-center gap-[8px] max-[375px]:gap-[5px] ">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2  max-[375px]:h-[40px] "><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2  max-[375px]:h-[40px] "><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2  max-[375px]:h-[40px] "><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2  max-[375px]:h-[40px] "><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items Outside hidden  w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="2">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_2.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items Rooms hidden w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="3">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_3.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items Bathroom hidden w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="4">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_4.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items Park hidden w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="5">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_5.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items View hidden  w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="6">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_6.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+</div>
+<div class="details_items_container hidden item_value_1   pt-[55px]" data-value="5">
+   <div class="one_items Outside  hidden w-[98.9vw] h-[91vh] flex  justify-between max-w-[1400px] bg-gray-900  justify-between  p-[20px]  max-[375px]:h-[40%] max-[975px]:h-[60%]" data-num="1" >
+<div class="left_content  h-[100%] w-[80%]  max-[375px]:w-[80%]  max-[375px]:h-[50%]  ">
+  <a class="max-[975px]:h-[120px]"><img class="big_img_details rounded-lg"  src="img/house_1.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]  align-center gap-[8px] max-[375px]:gap-[5px] ">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2  max-[375px]:h-[40px] "><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2  max-[375px]:h-[40px] "><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2  max-[375px]:h-[40px] "><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2  max-[375px]:h-[40px] "><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items Outside hidden  w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="2">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_2.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items Rooms hidden w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="3">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_3.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items Bathroom hidden w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="4">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_4.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items Park hidden w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="5">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_5.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items View hidden  w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="6">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_6.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+</div>
+<div class="details_items_container hidden item_value_1   pt-[55px]" data-value="6">
+   <div class="one_items Outside  hidden w-[98.9vw] h-[91vh] flex  justify-between max-w-[1400px] bg-gray-900  justify-between  p-[20px]  max-[375px]:h-[40%] max-[975px]:h-[60%]" data-num="1" >
+<div class="left_content  h-[100%] w-[80%]  max-[375px]:w-[80%]  max-[375px]:h-[50%]  ">
+  <a class="max-[975px]:h-[120px]"><img class="big_img_details rounded-lg"  src="img/house_1.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]  align-center gap-[8px] max-[375px]:gap-[5px] ">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2  max-[375px]:h-[40px] "><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2  max-[375px]:h-[40px] "><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2  max-[375px]:h-[40px] "><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2  max-[375px]:h-[40px] "><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items Outside hidden  w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="2">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_2.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items Rooms hidden w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="3">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_3.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items Bathroom hidden w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="4">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_4.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items Park hidden w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="5">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_5.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items View hidden  w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="6">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_6.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+</div>
+<div class="details_items_container hidden item_value_1   pt-[55px]" data-value="7">
+   <div class="one_items Outside  hidden w-[98.9vw] h-[91vh] flex  justify-between max-w-[1400px] bg-gray-900  justify-between  p-[20px]  max-[375px]:h-[40%] max-[975px]:h-[60%]" data-num="1" >
+<div class="left_content  h-[100%] w-[80%]  max-[375px]:w-[80%]  max-[375px]:h-[50%]  ">
+  <a class="max-[975px]:h-[120px]"><img class="big_img_details rounded-lg"  src="img/house_1.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]  align-center gap-[8px] max-[375px]:gap-[5px] ">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2  max-[375px]:h-[40px] "><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2  max-[375px]:h-[40px] "><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2  max-[375px]:h-[40px] "><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2  max-[375px]:h-[40px] "><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items Outside hidden  w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="2">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_2.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items Rooms hidden w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="3">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_3.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items Bathroom hidden w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="4">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_4.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items Park hidden w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="5">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_5.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items View hidden  w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="6">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_6.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+</div>
+
+
+
+<!-- <div class="details_items_containern hidden item_value_1  pt-[55px]" data-value="2">
+   <div class="one_items Outside  hidden w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="1">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_1.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items Outside hidden  w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="2">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_2.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items Rooms hidden w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="3">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_3.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items Bathroom hidden w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="4">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_4.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items Park hidden w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="5">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_5.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items View hidden  w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="6">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_6.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+</div>
+<div class="details_items_container hidden item_value_1  pt-[55px]" data-value="3">
+   <div class="one_items Outside  hidden w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="1">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_1.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items Outside hidden  w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="2">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_2.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items Rooms hidden w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="3">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_3.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items Bathroom hidden w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="4">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_4.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items Park hidden w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="5">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_5.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items View hidden  w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="6">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_6.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+</div>
+<div class="details_items_container hidden item_value_1  pt-[55px]" data-value="4">
+   <div class="one_items Outside  hidden w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="1">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_1.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items Outside hidden  w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="2">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_2.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items Rooms hidden w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="3">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_3.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items Bathroom hidden w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="4">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_4.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items Park hidden w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="5">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_5.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items View hidden  w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="6">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_6.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+</div>
+<div class="details_items_container hidden item_value_1  pt-[55px]" data-value="5">
+   <div class="one_items Outside  hidden w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="1">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_1.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items Outside hidden  w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="2">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_2.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items Rooms hidden w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="3">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_3.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items Bathroom hidden w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="4">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_4.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items Park hidden w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="5">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_5.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items View hidden  w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="6">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_6.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+</div>
+<div class="details_items_container hidden item_value_1  pt-[55px]" data-value="6">
+   <div class="one_items Outside  hidden w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="1">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_1.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items Outside hidden  w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="2">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_2.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items Rooms hidden w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="3">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_3.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items Bathroom hidden w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="4">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_4.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items Park hidden w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="5">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_5.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+   <div class="one_items View hidden  w-[98.9vw] h-[91vh] flex  max-w-[1400px] bg-gray-900  justify-between  p-[20px]" data-num="6">
+<div class="left_content  h-[100%] w-[80%]">
+  <a class=""><img class="big_img_details rounded-lg"  src="img/house_6.jpg" alt=""></a>
+</div>
+<div class="right_content w-[19%] flex flex-col justify-between h-[100%]">
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_1.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_2.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_3.jpg" alt=""></a>
+  <a class="h-[24%] overflow-hidden rounded-lg hover:border-2"><img class="small_img_details rounded-lg cursor-pointer duration-200 hover:scale-[1.3]" src="img/house_4.jpg" alt=""></a>
+</div>
+  </div>
+</div> -->
+</div>
+      <!----------[End full Details Items ]------------>
+      <!----------[Start Installment Section]------------>
+      <div
+        class="installment_container w-full h-[80px] my-[20px] relative flex overflow-hidden max-[375px]:h-[45px] max-[975px]:h-[45px]"
+      >
+        <div
+          class="installment_sec flex gap-[30px] p-[10px] w-full my_center relative max-[375px]:gap-[5px] max-[975px]:gap-[8px]"
+        >
+          <a class="w-[12%] h-[95%]"
+            ><img
+              src="img/installment_1.jpg"
+              class="cursor-pointer hover:border-2 border-gray-300"
+              alt=""
+          /></a>
+          <a class="w-[12%] h-[95%]"
+            ><img
+              src="img/installment_2  .jpg"
+              class="cursor-pointer hover:border-2 border-gray-300"
+              alt=""
+          /></a>
+          <a class="w-[12%] h-[95%]"
+            ><img
+              src="img/installment_3.png"
+              class="cursor-pointer hover:border-2 border-gray-300"
+              alt=""
+          /></a>
+          <a class="w-[15%] h-[95%]"
+            ><img
+              src="img/installment_4.png"
+              class="cursor-pointer hover:border-2 border-gray-300"
+              alt=""
+          /></a>
+          <a class="w-[15%] h-[95%]"
+            ><img
+              src="img/installment_5.png"
+              class="cursor-pointer hover:border-2 border-gray-300"
+              alt=""
+          /></a>
+          <a class="w-[15%] h-[95%]"
+            ><img
+              src="img/installment_6.jpeg"
+              class="cursor-pointer hover:border-2 border-gray-300"
+              alt=""
+          /></a>
+          <a class="w-[15%] h-[95%]"
+            ><img
+              src="img/installment_7.png"
+              class="cursor-pointer hover:border-2 border-gray-300"
+              alt=""
+          /></a>
+          <a class="w-[15%] h-[95%]"
+            ><img
+              src="img/installment_8.png"
+              class="cursor-pointer hover:border-2 border-gray-300"
+              alt=""
+          /></a>
+          <a class="w-[15%] h-[95%]"
+            ><img
+              src="img/installment_9.jpeg"
+              class="cursor-pointer hover:border-2 border-gray-300"
+              alt=""
+          /></a>
+        </div>
+      </div>
+      <!----------[ End Installment Section]------------>
+      <!----------[ Start Fotter]------------>
+      <div
+        class="footer_container bg-gray-900 text-white w-full relative flex flex-col p-[20px]"
+      >
+        <div
+          class="top_content mt-[30px] mb-[50px] flex justify-evenly w-full items-center"
+        >
+          <div class="box_1 w-[20%] h-[40px] max-[375px]:text-[8px]">
+            <a class="w-3/5 h-[20px]"
+              ><img class="w-[20px]" src="img/logo.jpeg" alt=""
+            /></a>
+            <p class="text-[12px] text-gray-400 text-center mt-[10px] max-[375px]:text-[6px] max-[975px]:text-[8px]">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            </p>
+          </div>
+          <div
+            class="box_2 text-[12px] mt-[5px] flex flex-col gap-[5px] text-gray-300 max-[375px]:text-[6px] max-[975px]:text-[7px]"
+          >
+            <h3>Company</h3>
+            <h3>About Us</h3>
+            <h3>Careers</h3>
+            <h3>Our Projects/h3>
+            <h3>News</h3>
+          </div>
+          <div
+            class="box_2 text-[12px] mt-[5px] flex flex-col gap-[5px] text-gray-300 max-[375px]:text-[6px] max-[975px]:text-[7px]"
+          >
+            <h3>Support</h3>
+            <h3>Stay Connected</h3>
+            <h3>Contact Us</h3>
+            <h3>Follow Us</h3>
+            <h3>Privacy Policy</h3>
+          </div>
+          <div
+            class="box_2 text-[12px] mt-[5px] flex flex-col gap-[5px] text-gray-300 max-[375px]:text-[6px] max-[975px]:text-[7px]"
+          >
+            <h3>Services</h3>
+            <h3>Buy Property</h3>
+            <h3>Rent Property</h3>
+            <h3>Property Managemen</h3>
+            <h3>Consultation</h3>
+          </div>
+          <div
+            class="box_2 text-[12px] mt-[5px] flex flex-col gap-[5px] text-gray-300 max-[375px]:text-[6px] max-[975px]:text-[7px]"
+          >
+            <h3>Legal</h3>
+            <h3>Privacy Policy</h3>
+            <h3>Terms of Service</h3>
+            <h3>Cookie Polic</h3>
+            <h3>Privacy Policy</h3>
+          </div>
+        </div>
+        <div
+          class="bottom_content w-4/5 p-[20px] flex flex-col justify-between items-center border-t-2 border-white mx-auto gap-[15px] pt-[80px]"
+        >
+          <p class="text-[12px] max-w-[350px] text-center max-[375px]:text-[8px] max-[975px]:text-[10px]">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Eum, rem
+            amet consectetur amet consectetur?
+          </p>
+          <div class="media text-[35px] flex gap-[30px] max-[375px]:text-[22px] max-[975px]:text-[25px]">
+            <a><i class="fa-brands fa-facebook"></i></a>
+            <a><i class="fa-brands fa-instagram"></i></a>
+            <a><i class="fa-brands fa-whatsapp"></i></a>
+            <a><i class="fa-solid fa-location-dot"></i></a>
+            <a><i class="fa-solid fa-phone"></i></a>
+          </div>
+          <h5 class="max-[375px]:text-[12px]  max-[975px]:text-[12px]">@Copyright All right reservied</h5>
+        </div>
+      </div>
+      <!----------[ End Fotter]------------>
+    </div>
+    <!----------[ End Main Page ]------------>
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- ----[  Main Js file] ---- -->
+    <script src="js/Main.js"></script>
+
+  </body>
+</html>
